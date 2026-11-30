@@ -1,0 +1,2232 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café con Ganoderma en Lima | Ganoderma Perú</title>
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#18110D">
+    <meta name="description" content="Café funcional, cappuccino e infusiones con Ganoderma lucidum. Tienda en San Borja, Lima. Entrega el mismo día en Lima y envíos a todo el Perú con Shalom.">
+    <link rel="canonical" href="https://www.ganodermaperu.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.ganodermaperu.com/">
+    <meta property="og:title" content="Café con Ganoderma en Lima | Ganoderma Perú">
+    <meta property="og:description" content="Somos mucho más que café. Fórmulas botánicas con Ganoderma lucidum.">
+    <meta property="og:image" content="https://www.ganodermaperu.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Ganoderma Perú: café funcional con Ganoderma">
+    <meta property="og:locale" content="es_PE">
+    <meta property="og:site_name" content="Ganoderma Perú">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Café con Ganoderma en Lima | Ganoderma Perú">
+    <meta name="twitter:description" content="Somos mucho más que café. Fórmulas botánicas con Ganoderma lucidum.">
+    <meta name="twitter:image" content="https://www.ganodermaperu.com/assets/og-image.jpg">
+
+    <link rel="preload" as="image" href="assets/hero/ganocoffee-premium.webp" type="image/webp" fetchpriority="high">
+    <link rel="icon" type="image/png" href="assets/brand/logo_gold.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"></noscript>
+
+    <!-- Estilos compilados (Tailwind) -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <style>
+        /* 3D Coverflow Stage */
+        .stage-viewport {
+            perspective: 1200px;
+            perspective-origin: 50% 50%;
+            overflow: hidden;
+            position: relative;
+            touch-action: pan-y;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+        .stage-track {
+            position: relative;
+            width: 100%;
+            height: 460px;
+            transform-style: preserve-3d;
+        }
+        @media (max-width: 640px) {
+            .stage-track {
+                height: 420px;
+            }
+        }
+
+        .stage-card {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 300px;
+            height: 430px;
+            margin-left: -150px;
+            margin-top: -215px;
+            transform-style: preserve-3d;
+            transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.45s ease, box-shadow 0.45s ease, border-color 0.45s ease;
+            will-change: transform, opacity;
+        }
+
+        @media (max-width: 640px) {
+            .stage-card {
+                width: 270px;
+                height: 400px;
+                margin-left: -135px;
+                margin-top: -200px;
+            }
+        }
+
+        /* Glassmorphism */
+        .cart-drop-ready { border-color: #C89D42 !important; background: rgba(200,157,66,.07); }
+        .cart-drop-over { background: rgba(200,157,66,.18) !important; transform: scale(1.01); }
+        .stage-card[draggable="true"] { -webkit-user-drag: element; }
+        .glass-dark {
+            background: rgba(24, 17, 13, 0.94);
+            border: 1px solid rgba(200, 157, 66, 0.28);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F5EFEB;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C89D42;
+            border-radius: 4px;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "LocalBusiness",
+    "Store"
+   ],
+   "@id": "https://www.ganodermaperu.com/#business",
+   "name": "Ganoderma Perú SAC",
+   "alternateName": "Ganoderma Perú",
+   "description": "Tienda de café funcional, cappuccino e infusiones con Ganoderma lucidum. Entrega el mismo día en Lima y envíos a todo el Perú con Shalom.",
+   "taxID": "20614774291",
+   "url": "https://www.ganodermaperu.com/",
+   "telephone": "+51938455644",
+   "image": "https://www.ganodermaperu.com/assets/og-image.jpg",
+   "logo": "https://www.ganodermaperu.com/assets/brand/logo_gold.png",
+   "priceRange": "S/ 25 - S/ 272",
+   "areaServed": {
+    "@type": "Country",
+    "name": "Perú"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Javier Prado Este 1802",
+    "addressLocality": "San Borja",
+    "addressRegion": "Lima",
+    "addressCountry": "PE"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "09:00",
+     "closes": "18:00"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.ganodermaperu.com/#website",
+   "url": "https://www.ganodermaperu.com/",
+   "name": "Ganoderma Perú",
+   "inLanguage": "es-PE",
+   "publisher": {
+    "@id": "https://www.ganodermaperu.com/#business"
+   }
+  },
+  {
+   "@type": "ItemList",
+   "name": "Catálogo Ganoderma Perú",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "Product",
+      "name": "Lingzhi Black Coffee 2 en 1",
+      "description": "Fórmula pura de café negro gourmet fermentado con extracto biodisponible de Ganoderma lucidum. Libre de azúcares y conservantes.",
+      "image": "https://www.ganodermaperu.com/assets/products/1.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "123.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "Product",
+      "name": "Pioir Chocolate Drink",
+      "description": "Bebida de chocolate en sobres enriquecida con extracto de Ganoderma lucidum. Sabor suave y reconfortante para toda la familia.",
+      "image": "https://www.ganodermaperu.com/assets/products/2.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "140.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Product",
+      "name": "Impulso Natural Cappuccino 8 en 1",
+      "description": "Cappuccino 8 en 1 con Ganoderma, pensado para impulsar tu bienestar diario con sabor cremoso.",
+      "image": "https://www.ganodermaperu.com/assets/products/3.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "50.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "Product",
+      "name": "Lingzhi Tea Latte DXN",
+      "description": "Mezcla instantánea de té con leche enriquecida con extracto de Ganoderma lucidum. Sabor suave y cremoso.",
+      "image": "https://www.ganodermaperu.com/assets/products/4.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "156.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "Product",
+      "name": "Té Verde con Reishi",
+      "description": "Té verde premium con Reishi (Ganoderma lucidum), una infusión suave y herbal para acompañar tu día.",
+      "image": "https://www.ganodermaperu.com/assets/products/5.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "25.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "Product",
+      "name": "GanoCoff Premium",
+      "description": "Café funcional premium con Ganoderma, Vitaminas A, B, C, D y E, Noni, Yacón y Ginseng. Una fórmula botánica para tu energía y bienestar diario.",
+      "image": "https://www.ganodermaperu.com/assets/products/6.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "45.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "Product",
+      "name": "Cappuccino 3 en 1 Pioir",
+      "description": "Fórmula clásica de café instantáneo con crema no láctea de origen vegetal y extracto puro de Ganoderma lucidum.",
+      "image": "https://www.ganodermaperu.com/assets/products/7.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "125.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "Product",
+      "name": "Té de Pioir con Ganoderma",
+      "description": "Exclusiva infusión de Té Rojo Rooibos sudafricano con Ganoderma. Libre de teína, ideal para relajación y bienestar celular.",
+      "image": "https://www.ganodermaperu.com/assets/products/8.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "133.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "Product",
+      "name": "Café Pioir Black",
+      "description": "Café negro puro sin azúcar enriquecido con Reishi rojo. Aumenta la oxigenación celular y la claridad mental.",
+      "image": "https://www.ganodermaperu.com/assets/products/9.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "125.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "item": {
+      "@type": "Product",
+      "name": "Café Lingzhi 3 en 1",
+      "description": "La icónica fórmula de DXN que combina café arábica brasileño, crema vegetal de alta solubilidad y extracto de Lingzhi.",
+      "image": "https://www.ganodermaperu.com/assets/products/10.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "123.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "item": {
+      "@type": "Product",
+      "name": "Chocolate con Ganoderma",
+      "description": "Fórmula gourmet de cacao fino de aroma y malta con extracto de Ganoderma lucidum. Placer nutritivo para toda la familia.",
+      "image": "https://www.ganodermaperu.com/assets/products/11.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "140.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "item": {
+      "@type": "Product",
+      "name": "Coffee Extreme 8 en 1",
+      "description": "Para paladares exigentes que buscan un perfil aromático intenso y profundo con los beneficios antioxidantes del Ganoderma.",
+      "image": "https://www.ganodermaperu.com/assets/products/12.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "70.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "item": {
+      "@type": "Product",
+      "name": "Cappuccino Lata 600g",
+      "description": "Presentación institucional de 600 gramos para amantes del cappuccino diario que buscan máximo rendimiento y frescura.",
+      "image": "https://www.ganodermaperu.com/assets/products/13.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "80.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "item": {
+      "@type": "Product",
+      "name": "Vita Café DXN",
+      "description": "Sinergia adaptógena avanzada que combina café gourmet con Ganoderma lucidum, Ginseng panax y Tongkat Ali.",
+      "image": "https://www.ganodermaperu.com/assets/products/14.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "156.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "item": {
+      "@type": "Product",
+      "name": "Pioir C'real Spirulina",
+      "description": "Microalga Arthrospira platensis deshidratada enriquecida con cereal integral. Fuente excepcional de clorofila y proteínas.",
+      "image": "https://www.ganodermaperu.com/assets/products/15.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "133.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "item": {
+      "@type": "Product",
+      "name": "Cappuccino Lata 350g",
+      "description": "Mezcla instantánea en polvo para preparar cappuccino espumoso y aromático enriquecido con Ganoderma lucidum.",
+      "image": "https://www.ganodermaperu.com/assets/products/16.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "45.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "item": {
+      "@type": "Product",
+      "name": "Cappuccino Premium 10 en 1",
+      "description": "La máxima expresión botánica: café, Ganoderma, Ginseng, Cordyceps, Maca andina y micronutrientes.",
+      "image": "https://www.ganodermaperu.com/assets/products/17.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "80.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "item": {
+      "@type": "Product",
+      "name": "Cappuccino Premium 8 en 1",
+      "description": "Cappuccino instantáneo 8 en 1 con Ganoderma, en práctica presentación de 20 sobres para tu día a día.",
+      "image": "https://www.ganodermaperu.com/assets/products/cappuccino-8en1-caja.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "70.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "item": {
+      "@type": "Product",
+      "name": "Pioir LatteRico",
+      "description": "Premezcla de café con leche enriquecida con extracto de Ganoderma lucidum. Sabor suave y cremoso.",
+      "image": "https://www.ganodermaperu.com/assets/products/pioir-latterico.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "133.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "item": {
+      "@type": "Product",
+      "name": "Pioir MochaRico",
+      "description": "Premezcla de café con cacao y extracto de Ganoderma lucidum, con el equilibrio perfecto entre café y chocolate.",
+      "image": "https://www.ganodermaperu.com/assets/products/pioir-mocharico.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "133.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "item": {
+      "@type": "Product",
+      "name": "Cocozhi DXN",
+      "description": "Mezcla para preparar bebida de cacao con extracto de Ganoderma. Sabor intenso y reconfortante.",
+      "image": "https://www.ganodermaperu.com/assets/products/cocozhi.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "156.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "item": {
+      "@type": "Product",
+      "name": "Spirulina Cereal DXN",
+      "description": "Cereal preparado a base de trigo con Spirulina, para un desayuno nutritivo y práctico.",
+      "image": "https://www.ganodermaperu.com/assets/products/spirulina-cereal-dxn.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "272.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "item": {
+      "@type": "Product",
+      "name": "Reskine Collagen Drink",
+      "description": "Colágeno bebible en sobres individuales, con frutos rojos y Ganoderma, de la línea Gano Plus.",
+      "image": "https://www.ganodermaperu.com/assets/products/reskine-collagen.webp",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "PEN",
+       "price": "234.00",
+       "url": "https://www.ganodermaperu.com/#coleccion"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
+    </script>
+</head>
+<body class="bg-latte-cream-light text-dark-espresso font-sans antialiased selection:bg-roasted-gold selection:text-dark-espresso min-h-screen">
+
+    <!-- MODAL DE CONSENTIMIENTO INICIAL AL ENTRAR (TÉRMINOS Y COOKIES) -->
+    <div id="welcome-consent-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md transition-opacity duration-300">
+        <div class="glass-dark max-w-lg w-full rounded-3xl border border-roasted-gold/50 shadow-2xl p-6 sm:p-8 text-center text-latte-cream relative animate-fade-in">
+            <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-roasted-gold/20 text-roasted-gold flex items-center justify-center border border-roasted-gold/40">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                </svg>
+            </div>
+            <span class="text-[10px] font-bold uppercase tracking-[0.25em] text-roasted-gold block mb-1">
+                GANODERMA PERÚ SAC &bull; CONFORMIDAD LEGAL
+            </span>
+            <h2 class="font-serif text-2xl font-bold text-latte-cream mb-3">
+                Bienvenido a Ganoderma Perú
+            </h2>
+            <p class="text-xs text-latte-cream/80 font-light leading-relaxed mb-6">
+                Para garantizar una navegación segura, optimizar tu experiencia y atender pedidos conforme a la <strong class="text-roasted-gold font-normal">Ley N° 29733</strong> (Protección de Datos Personales en Perú) y su Reglamento <strong class="text-roasted-gold font-normal">D.S. N° 016-2024-JUS</strong>, solicitamos tu aceptación de nuestros términos y cookies.
+            </p>
+
+            <div class="p-3.5 rounded-xl bg-black/40 border border-roasted-gold/20 mb-6 text-left space-y-2 text-[11px] text-latte-cream/70 font-light">
+                <label class="flex items-start gap-2.5 cursor-pointer">
+                    <input type="checkbox" id="consent-terms-check" checked class="mt-0.5 rounded text-roasted-gold focus:ring-0">
+                    <span>Acepto los <button type="button" onclick="openLegalModal('terminos')" class="text-roasted-gold underline hover:text-white">Términos y Condiciones</button> y la <button type="button" onclick="openLegalModal('privacidad')" class="text-roasted-gold underline hover:text-white">Política de Privacidad</button>.</span>
+                </label>
+                <label class="flex items-start gap-2.5 cursor-pointer">
+                    <input type="checkbox" id="consent-cookies-check" checked class="mt-0.5 rounded text-roasted-gold focus:ring-0">
+                    <span>Acepto el uso de <button type="button" onclick="openLegalModal('cookies')" class="text-roasted-gold underline hover:text-white">Cookies técnicas y de medición</button> para la navegación y para mejorar nuestras campañas.</span>
+                </label>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                <button type="button" onclick="confirmWelcomeConsent('all')" class="w-full sm:w-auto px-8 py-3 rounded-full text-xs font-bold uppercase tracking-wider bg-roasted-gold text-dark-espresso hover:bg-roasted-gold-hover transition-all duration-300 shadow-md hover:scale-105">
+                    Aceptar y Entrar
+                </button>
+                <button type="button" onclick="confirmWelcomeConsent('essential')" class="w-full sm:w-auto px-6 py-3 rounded-full text-xs font-semibold uppercase tracking-wider border border-roasted-gold/40 text-latte-cream hover:bg-roasted-gold/10 transition-all">
+                    Solo Esenciales
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER GLOBAL FLOTANTE -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-40 transition-all duration-300 bg-dark-espresso/90 backdrop-blur-md border-b border-roasted-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#esencia" class="flex items-center gap-3 group" aria-label="Inicio Ganoderma Perú">
+                <img src="assets/brand/logo_gold.png" alt="Logotipo Ganoderma Perú" width="75" height="44" fetchpriority="high" class="h-11 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
+            </a>
+
+            <!-- Navegación Escritorio -->
+            <nav class="hidden md:flex items-center gap-8 text-[11px] font-medium tracking-[0.2em] uppercase text-latte-cream/80">
+                <a href="#esencia" class="hover:text-roasted-gold transition-colors">Esencia</a>
+                <a href="#coleccion" class="hover:text-roasted-gold transition-colors">Catálogo</a>
+                <a href="#origen" class="hover:text-roasted-gold transition-colors">Origen Bio</a>
+                <a href="#testimonios" class="hover:text-roasted-gold transition-colors">Testimonios</a>
+                <a href="#contacto" class="hover:text-roasted-gold transition-colors">Sede</a>
+                <button type="button" onclick="openReclamosModal()" class="text-latte-cream/50 hover:text-roasted-gold flex items-center gap-1.5 transition-colors">
+                    <span>Libro de Reclamaciones</span>
+                </button>
+            </nav>
+
+            <!-- CTA Directo -->
+            <div class="flex items-center gap-3">
+                <a href="https://wa.me/51938455644?text=Hola%20Ganoderma%20Perú,%20deseo%20comprar%20fórmulas%20funcionales" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center justify-center px-6 py-2.5 rounded-full text-xs font-semibold tracking-wider uppercase bg-roasted-gold text-dark-espresso hover:bg-roasted-gold-hover transition-all duration-300 shadow-md hover:scale-105">
+                    WhatsApp Oficial
+                </a>
+
+                <button type="button" onclick="toggleMobileMenu()" class="md:hidden p-2 text-latte-cream hover:text-roasted-gold focus:outline-none" aria-label="Menú">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-dark-espresso/98 border-b border-roasted-gold/20 px-6 py-6">
+            <nav class="flex flex-col gap-4 text-xs font-medium tracking-widest uppercase text-latte-cream/90">
+                <a href="#esencia" onclick="toggleMobileMenu()" class="hover:text-roasted-gold py-1">Esencia</a>
+                <a href="#coleccion" onclick="toggleMobileMenu()" class="hover:text-roasted-gold py-1">Catálogo de Fórmulas</a>
+                <a href="#origen" onclick="toggleMobileMenu()" class="hover:text-roasted-gold py-1">Origen Bio</a>
+                <a href="#testimonios" onclick="toggleMobileMenu()" class="hover:text-roasted-gold py-1">Testimonios</a>
+                <a href="#contacto" onclick="toggleMobileMenu()" class="hover:text-roasted-gold py-1">Sede y Atención</a>
+                <button type="button" onclick="toggleMobileMenu(); openReclamosModal();" class="text-left text-roasted-gold py-1">
+                    Libro de Reclamaciones Virtual
+                </button>
+                <a href="https://wa.me/51938455644?text=Hola%20Ganoderma%20Perú,%20deseo%20comprar%20fórmulas%20funcionales" target="_blank" rel="noopener noreferrer" class="mt-2 text-center py-3 rounded-full text-xs font-bold uppercase tracking-wider bg-roasted-gold text-dark-espresso">
+                    Comprar por WhatsApp
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- SECCIÓN 1: HERO — SELECTOR CURVO DE PRODUCTOS (reemplaza el video; el scroll avanza el selector) -->
+        <style>
+            #esencia { position: relative; width: 100%; height: 200svh; background: #18110D; }
+            #esencia .rt-frame { position: sticky; top: 0; width: 100%; height: 100svh; overflow: hidden; background: #18110D; isolation: isolate; }
+
+            /* Fondo único: foto completa del producto activo */
+            #esencia .rt-bg-clip { position: absolute; inset: 0; clip-path: inset(0); will-change: clip-path; }
+            #esencia .rt-bg { position: absolute; left: 0; top: 0; width: 100%; height: calc(100% + 12svh); will-change: transform; }
+            #esencia .rt-bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .6s ease; }
+            #esencia .rt-bg img.is-on { opacity: 1; }
+            #esencia .rt-shade { position: absolute; inset: 0; pointer-events: none;
+                background:
+                    linear-gradient(90deg, rgba(24,17,13,.82) 0%, rgba(24,17,13,.5) 38%, rgba(24,17,13,0) 70%),
+                    linear-gradient(0deg, rgba(24,17,13,.78) 0%, rgba(24,17,13,0) 42%),
+                    linear-gradient(180deg, rgba(24,17,13,.45) 0%, rgba(24,17,13,0) 22%); }
+
+            /* Rueda curva */
+            #esencia .rt-wheel { position: absolute; left: 0; top: 0; bottom: 0; width: min(82%, 640px); overflow: hidden; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; z-index: 3; }
+            #esencia .rt-wheel.is-drag { cursor: grabbing; }
+            #esencia .rt-origin { position: absolute; left: clamp(16px, 4vw, 64px); top: 44%; width: 0; height: 0; }
+            #esencia .rt-label { position: absolute; left: 0; top: 0; margin: 0; padding: 0; border: 0; background: none; text-align: left; white-space: nowrap;
+                font-family: 'Playfair Display', Georgia, serif; font-weight: 500; letter-spacing: -.01em; line-height: 1.1;
+                font-size: calc(var(--rt-u, 20px) * 2.6); color: #F5EFEB; opacity: 0; pointer-events: none;
+                text-shadow: 0 2px 24px rgba(24,17,13,.55); will-change: transform, opacity; transition: opacity .3s ease; cursor: pointer; }
+            #esencia .rt-label:focus { outline: none; }
+            #esencia .rt-label:focus-visible { outline: 2px solid #C89D42; outline-offset: 6px; border-radius: 4px; }
+
+            /* Título */
+            #esencia .rt-title { position: absolute; left: clamp(16px, 4vw, 64px); bottom: clamp(120px, 15svh, 170px); margin: 0; z-index: 2; pointer-events: none;
+                font-family: 'Playfair Display', Georgia, serif; font-weight: 400; text-transform: lowercase; letter-spacing: -.03em; line-height: .95;
+                max-width: min(92vw, 11.5ch); font-size: clamp(2.6rem, 5.8vw, 5.8rem); color: #F5EFEB; text-shadow: 0 4px 40px rgba(24,17,13,.5); }
+            #esencia .rt-title i { font-style: normal; color: #C89D42; }
+
+            /* Controles externos al arte */
+            #esencia .rt-bar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 4; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px;
+                padding: 0 clamp(16px, 4vw, 64px) calc(20px + env(safe-area-inset-bottom, 0px)); }
+            #esencia .rt-ctrls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+            #esencia .rt-btn { height: 38px; min-width: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid rgba(200,157,66,.45); background: rgba(24,17,13,.55);
+                color: #F5EFEB; font: 600 10px/1 'Montserrat', system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; cursor: pointer; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+                transition: background .25s, color .25s, border-color .25s; display: inline-flex; align-items: center; justify-content: center; }
+            #esencia .rt-btn:hover { background: #C89D42; color: #18110D; border-color: #C89D42; }
+            #esencia .rt-btn:focus-visible, #esencia .rt-skip:focus-visible, #esencia .rt-cta:focus-visible { outline: 2px solid #C89D42; outline-offset: 3px; }
+            #esencia .rt-skip { color: rgba(245,239,235,.7); font: 500 10px/1 'Montserrat', system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; text-decoration: underline; text-underline-offset: 4px; margin-left: 6px; }
+            #esencia .rt-skip:hover { color: #C89D42; }
+            #esencia .rt-cta { display: inline-block; padding: 12px 30px; border-radius: 999px; background: #C89D42; color: #18110D; font: 700 12px/1 'Montserrat', system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; box-shadow: 0 6px 20px rgba(0,0,0,.3); transition: background .3s, transform .3s; }
+            #esencia .rt-cta:hover { background: #B28834; transform: scale(1.05); }
+            #esencia .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+            #esencia .rt-hint { position: absolute; left: 50%; bottom: 74px; transform: translateX(-50%); z-index: 2; pointer-events: none; display: none; flex-direction: column; align-items: center; gap: 4px; color: rgba(245,239,235,.5); }
+            @media (min-width: 1024px) { #esencia .rt-hint { display: flex; } }
+
+            #esencia .rt-frame.is-loading .rt-wheel, #esencia .rt-frame.is-loading .rt-title { opacity: 0; }
+            #esencia .rt-wheel, #esencia .rt-title { transition: opacity .8s ease; }
+
+            @media (min-width: 640px) { #esencia .rt-wheel { bottom: 34%; } #esencia .rt-bar { padding-right: calc(clamp(16px, 4vw, 64px) + 68px); } }
+            @media (max-width: 639px) { #esencia .rt-label { font-size: calc(var(--rt-u, 14px) * 2.1); } #esencia .rt-wheel { bottom: 24%; } }
+            @media (prefers-reduced-motion: reduce) {
+                #esencia { height: 100svh; }
+                #esencia .rt-bg img, #esencia .rt-label, #esencia .rt-wheel, #esencia .rt-title { transition: none; }
+            }
+        </style>
+
+        <section id="esencia" aria-label="Fórmulas Ganoderma Perú: selector de productos" data-rt>
+            <div class="rt-frame" id="rt-frame">
+                <div class="rt-bg-clip" id="rt-clip"><div class="rt-bg" id="rt-bg" aria-hidden="true"></div></div>
+                <div class="rt-shade" aria-hidden="true"></div>
+
+                <h1 class="rt-title">
+                    <span class="sr-only">Somos mucho más que café: café funcional con Ganoderma en Lima y todo el Perú</span>
+                    <span aria-hidden="true">somos mucho más que café<i>.</i></span>
+                </h1>
+
+                <div class="rt-wheel" id="rt-wheel" role="group" aria-label="Fórmulas Ganoderma Perú">
+                    <div class="rt-origin" id="rt-origin"></div>
+                </div>
+
+                <div class="rt-hint" aria-hidden="true">
+                    <span style="font-size:9px;letter-spacing:.2em;text-transform:uppercase;font-weight:600">Desliza</span>
+                    <svg class="w-3.5 h-3.5 animate-bounce text-roasted-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                </div>
+
+                <div class="rt-bar">
+                    <div class="rt-ctrls">
+                        <button type="button" class="rt-btn" id="rt-prev" aria-label="Producto anterior">&#8249;</button>
+                        <button type="button" class="rt-btn" id="rt-next" aria-label="Producto siguiente">&#8250;</button>
+                        <button type="button" class="rt-btn" id="rt-pause" aria-pressed="false">Pausa</button>
+                        <button type="button" class="rt-btn" id="rt-replay">Repetir</button>
+                        <a class="rt-skip" href="#coleccion">Saltar animación</a>
+                    </div>
+                    <a href="#coleccion" class="rt-cta">Ver Catálogo</a>
+                </div>
+
+                <p class="sr-only" id="rt-status" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: CATÁLOGO DE PRODUCTOS Y CARRITO (E-COMMERCE) (100% RESPONSIVO EN MÓVILES Y ESCRITORIO) -->
+        <section id="coleccion" class="py-24 sm:py-32 bg-[#120D0A] text-latte-cream relative overflow-hidden border-y border-roasted-gold/20">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-roasted-gold/10 rounded-full filter blur-[140px] pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+                <div class="text-center max-w-3xl mx-auto mb-10">
+                    <span class="text-[10px] font-bold uppercase tracking-[0.3em] text-roasted-gold block mb-2">
+                        COLECCIÓN EXCLUSIVA &bull; 23 FÓRMULAS
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-normal text-latte-cream mb-3">
+                        Nuestras Fórmulas
+                    </h2>
+                    <p class="text-xs sm:text-sm text-latte-cream/70 font-light max-w-lg mx-auto">
+                        Desliza para explorar. Arrastra una fórmula al carrito o toca +.
+                    </p>
+                </div>
+
+                <!-- Filtros de Categoría -->
+                <div class="flex items-center justify-center gap-2 overflow-x-auto pb-4 mb-8 no-scrollbar" id="category-pills">
+                    <button type="button" onclick="filterCatalog('todos')" class="pill-btn px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 bg-roasted-gold text-dark-espresso" data-cat="todos">
+                        Todos (23)
+                    </button>
+                    <button type="button" onclick="filterCatalog('cafe')" class="pill-btn px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 bg-dark-espresso border border-roasted-gold/30 text-latte-cream/70 hover:text-roasted-gold" data-cat="cafe">
+                        Café
+                    </button>
+                    <button type="button" onclick="filterCatalog('cappuccino')" class="pill-btn px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 bg-dark-espresso border border-roasted-gold/30 text-latte-cream/70 hover:text-roasted-gold" data-cat="cappuccino">
+                        Cappuccino
+                    </button>
+                    <button type="button" onclick="filterCatalog('te')" class="pill-btn px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 bg-dark-espresso border border-roasted-gold/30 text-latte-cream/70 hover:text-roasted-gold" data-cat="te">
+                        Té
+                    </button>
+                    <button type="button" onclick="filterCatalog('chocolate')" class="pill-btn px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 bg-dark-espresso border border-roasted-gold/30 text-latte-cream/70 hover:text-roasted-gold" data-cat="chocolate">
+                        Chocolate
+                    </button>
+                    <button type="button" onclick="filterCatalog('nutricion')" class="pill-btn px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 bg-dark-espresso border border-roasted-gold/30 text-latte-cream/70 hover:text-roasted-gold" data-cat="nutricion">
+                        Nutrición
+                    </button>
+                </div>
+
+                <!-- Escenario 3D Coverflow Responsivo -->
+                <div class="relative w-full stage-viewport py-2" id="carousel-viewport">
+                    <!-- Flechas Laterales -->
+                    <button type="button" onclick="slideStage(-1)" class="absolute left-2 sm:left-6 top-1/2 -translate-y-1/2 z-40 w-11 h-11 rounded-full bg-dark-espresso/90 border border-roasted-gold/50 text-roasted-gold flex items-center justify-center shadow-luxury hover:bg-roasted-gold hover:text-dark-espresso transition-all hover:scale-110" aria-label="Anterior">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                    </button>
+                    <button type="button" onclick="slideStage(1)" class="absolute right-2 sm:right-6 top-1/2 -translate-y-1/2 z-40 w-11 h-11 rounded-full bg-dark-espresso/90 border border-roasted-gold/50 text-roasted-gold flex items-center justify-center shadow-luxury hover:bg-roasted-gold hover:text-dark-espresso transition-all hover:scale-110" aria-label="Siguiente">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+
+                    <!-- Pista de Tarjetas -->
+                    <div class="stage-track" id="stage-track">
+                        <!-- Las tarjetas se generan dinámicamente -->
+                    </div>
+                </div>
+
+                <!-- Indicador y Puntos de Navegación -->
+                <div class="mt-4 flex flex-col items-center justify-center gap-3">
+                    <span id="carousel-indicator" class="text-xs font-semibold uppercase tracking-widest text-roasted-gold">
+                        Fórmula 1 de 23
+                    </span>
+                    <div class="flex items-center gap-1.5" id="carousel-dots">
+                        <!-- Dots -->
+                    </div>
+                </div>
+
+                <!-- CARRITO: arrastra una fórmula aquí o usa el botón + de la tarjeta -->
+                <div id="cart-panel" class="mt-12 max-w-3xl mx-auto rounded-2xl border border-roasted-gold/30 bg-black/30 p-4 sm:p-5 scroll-mt-28">
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="font-serif text-lg text-latte-cream flex items-center gap-2">
+                            <svg class="w-5 h-5 text-roasted-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 3h2l.4 2M7 13h10l3-8H5.4M7 13L5.4 5M7 13l-2.3 2.3a1 1 0 00.7 1.7H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                            Tu carrito
+                            <span id="cart-count" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-roasted-gold text-dark-espresso">0</span>
+                        </h3>
+                        <button type="button" id="cart-clear" onclick="clearCart()" class="hidden text-[10px] uppercase tracking-widest text-latte-cream/50 hover:text-roasted-gold transition-colors">Vaciar</button>
+                    </div>
+
+                    <div id="cart-dropzone" class="rounded-xl border-2 border-dashed border-roasted-gold/40 p-3 min-h-[92px] transition-all duration-200">
+                        <p id="cart-empty" class="text-center text-xs text-latte-cream/55 py-6">Arrastra aquí una fórmula o toca <strong class="text-roasted-gold">+</strong> en su tarjeta</p>
+                        <ul id="cart-items" class="space-y-2"></ul>
+                    </div>
+
+                    <div id="cart-footer" class="hidden mt-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+                        <div class="text-center sm:text-left">
+                            <p class="text-[10px] uppercase tracking-widest text-latte-cream/50">Total estimado</p>
+                            <p id="cart-total" class="font-serif text-2xl text-roasted-gold leading-none"></p>
+                            <p id="cart-note" class="text-[10px] text-latte-cream/50 mt-1"></p>
+                        </div>
+                        <a id="cart-buy" href="#" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center px-8 py-3 rounded-full text-xs font-bold uppercase tracking-widest bg-roasted-gold text-dark-espresso hover:bg-roasted-gold-hover transition-all shadow-md">
+                            Comprar ahora
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: ORIGEN BIO & ESTIMULACIÓN ENDÓGENA (CONTRASTE CLARO BEIGE) -->
+        <section id="origen" class="py-24 sm:py-32 bg-latte-cream relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+                    <div class="lg:col-span-6 relative">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-warm-mocha/20 bg-dark-espresso group">
+                            <video id="coffee-video" loop muted playsinline preload="none" poster="assets/videos/coffee-pour-poster.webp" class="w-full h-80 sm:h-96 object-cover transition-transform duration-700 group-hover:scale-105">
+                                <source data-src="assets/videos/coffee-pour.mp4" type="video/mp4">
+                            </video>
+                            <div class="absolute inset-0 bg-gradient-to-t from-dark-espresso/80 via-transparent to-transparent"></div>
+                            <div class="absolute bottom-5 left-6 right-6 flex items-center justify-between text-xs text-latte-cream">
+                                <span class="font-serif italic text-sm text-roasted-gold">El arte del vertido gourmet</span>
+                                <span class="text-[10px] uppercase tracking-widest text-latte-cream/70">0% Acidez &bull; 100% Biodisponible</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6 space-y-6">
+                        <div>
+                            <span class="text-[10px] font-bold uppercase tracking-[0.25em] text-forest-ganoderma block mb-2">
+                                ESTIMULACIÓN CELULAR BIO
+                            </span>
+                            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal text-dark-espresso leading-tight">
+                                Haz que tu cuerpo produzca colágeno naturalmente
+                            </h2>
+                        </div>
+
+                        <div class="p-6 rounded-2xl bg-white border border-roasted-gold/40 shadow-sm space-y-2">
+                            <div class="flex items-center gap-2 text-forest-ganoderma font-bold text-xs uppercase tracking-wider">
+                                <svg class="w-4 h-4 text-roasted-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                                </svg>
+                                <span>Aclaración Técnica Obligatoria</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-dark-espresso/90 leading-relaxed font-medium">
+                                &ldquo;Este producto no contiene colágeno añadido. Su formulación botánica con <strong class="text-warm-mocha font-semibold">Ganoderma lucidum</strong> estimula los fibroblastos para promover la síntesis biológica y autónoma de colágeno en el organismo.&rdquo;
+                            </p>
+                        </div>
+
+                        <p class="text-xs sm:text-sm text-dark-espresso/75 leading-relaxed font-light">
+                            Nuestras bebidas alcalinizan tu organismo. Los polisacáridos bioactivos neutralizan el daño oxidativo cotidiano, preservando la matriz dérmica y articular sin irritación gástrica ni acidez.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+                            <div class="p-4 rounded-xl bg-white/70 border border-warm-mocha/15">
+                                <span class="text-xs font-bold text-dark-espresso block uppercase tracking-wider mb-1">Energía Limpia</span>
+                                <span class="text-[11px] text-dark-espresso/70 leading-snug block font-light">Sin taquicardia ni picos de cortisol.</span>
+                            </div>
+                            <div class="p-4 rounded-xl bg-white/70 border border-warm-mocha/15">
+                                <span class="text-xs font-bold text-dark-espresso block uppercase tracking-wider mb-1">Defensa Celular</span>
+                                <span class="text-[11px] text-dark-espresso/70 leading-snug block font-light">Beta-glucanos 1,3/1,6 protectores.</span>
+                            </div>
+                            <div class="p-4 rounded-xl bg-white/70 border border-warm-mocha/15">
+                                <span class="text-xs font-bold text-dark-espresso block uppercase tracking-wider mb-1">Síntesis Dérmica</span>
+                                <span class="text-[11px] text-dark-espresso/70 leading-snug block font-light">Estimulación autónoma de fibroblastos.</span>
+                            </div>
+                        </div>
+
+                        <div class="pt-2 flex items-center gap-6 text-[11px] text-dark-espresso/60 border-t border-dark-espresso/10">
+                            <span>DIGESA: <strong class="text-dark-espresso font-semibold">P2987022N/NAATRD</strong></span>
+                            <span>&bull;</span>
+                            <span>Distribuidores Independientes</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: TESTIMONIOS (CONTRASTE CLARO Y BIO) -->
+        <section id="testimonios" class="py-24 sm:py-32 bg-latte-cream-light relative border-b border-warm-mocha/15">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-[10px] font-bold uppercase tracking-[0.25em] text-forest-ganoderma block mb-2">
+                        COMUNIDAD Y BIENESTAR
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-normal text-dark-espresso mb-3">
+                        Historias Reales de Bienestar
+                    </h2>
+                    <p class="text-xs sm:text-sm text-dark-espresso/70 font-light">
+                        Personas que integraron las fórmulas botánicas a su día a día.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                    <div class="p-7 rounded-2xl bg-white border border-warm-mocha/15 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-1 text-roasted-gold mb-3">
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            </div>
+                            <blockquote class="font-serif italic text-xs sm:text-sm text-dark-espresso/85 leading-relaxed mb-6">
+                                &ldquo;Sabor excepcional y energía sostenida. Lo consumo antes de entrenar y la resistencia celular es notable. Ganoderma es mi aliado diario sin generar fatiga.&rdquo;
+                            </blockquote>
+                        </div>
+                        <div class="flex items-center gap-3 pt-3 border-t border-warm-mocha/10">
+                            <img src="assets/clients/1.webp" alt="XingYong Chen" width="44" height="44" loading="lazy" decoding="async" class="w-11 h-11 rounded-full object-cover border border-roasted-gold/40">
+                            <div>
+                                <h3 class="text-xs font-bold text-dark-espresso uppercase tracking-wider">XingYong Chen</h3>
+                                <span class="text-[10px] text-warm-mocha tracking-wide block">Empresario y Deportista</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-7 rounded-2xl bg-white border border-warm-mocha/15 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-1 text-roasted-gold mb-3">
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            </div>
+                            <blockquote class="font-serif italic text-xs sm:text-sm text-dark-espresso/85 leading-relaxed mb-6">
+                                &ldquo;Una pausa que me recarga por completo. Claridad mental para mi jornada de trabajo, sin la acidez ni la taquicardia del café convencional.&rdquo;
+                            </blockquote>
+                        </div>
+                        <div class="flex items-center gap-3 pt-3 border-t border-warm-mocha/10">
+                            <img src="assets/clients/2.webp" alt="Wendy Gonzales" width="44" height="44" loading="lazy" decoding="async" class="w-11 h-11 rounded-full object-cover border border-roasted-gold/40">
+                            <div>
+                                <h3 class="text-xs font-bold text-dark-espresso uppercase tracking-wider">Wendy Gonzales</h3>
+                                <span class="text-[10px] text-warm-mocha tracking-wide block">Finanzas y Contabilidad</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-7 rounded-2xl bg-white border border-warm-mocha/15 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-1 text-roasted-gold mb-3">
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            </div>
+                            <blockquote class="font-serif italic text-xs sm:text-sm text-dark-espresso/85 leading-relaxed mb-6">
+                                &ldquo;Calidad insuperable y despacho puntual en Lima. El aroma y la textura cremosa han hecho que toda mi familia lo integre a su rutina matutina.&rdquo;
+                            </blockquote>
+                        </div>
+                        <div class="flex items-center gap-3 pt-3 border-t border-warm-mocha/10">
+                            <img src="assets/clients/3.webp" alt="Pedro Ruiz" width="44" height="44" loading="lazy" decoding="async" class="w-11 h-11 rounded-full object-cover border border-roasted-gold/40">
+                            <div>
+                                <h3 class="text-xs font-bold text-dark-espresso uppercase tracking-wider">Pedro Ruiz</h3>
+                                <span class="text-[10px] text-warm-mocha tracking-wide block">Cliente Frecuente</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: PREGUNTAS FRECUENTES -->
+        <section id="faq" class="py-20 sm:py-28 bg-latte-cream relative">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6">
+                <div class="text-center mb-10">
+                    <span class="text-[10px] font-bold uppercase tracking-[0.25em] text-forest-ganoderma block mb-2">
+                        CLARIDAD
+                    </span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-normal text-dark-espresso">
+                        Preguntas Frecuentes
+                    </h2>
+                </div>
+
+                <div class="space-y-3">
+
+                    <div class="rounded-xl overflow-hidden bg-white border border-warm-mocha/15">
+                        <button type="button" onclick="toggleFaq(0)" class="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 focus:outline-none" aria-expanded="false" id="faq-btn-0">
+                            <span class="font-serif text-xs sm:text-sm font-semibold text-dark-espresso">
+                                ¿Qué diferencia al café con Ganoderma del café convencional?
+                            </span>
+                            <svg id="faq-icon-0" class="w-4 h-4 text-roasted-gold transform transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div id="faq-content-0" class="hidden px-4 sm:px-5 pb-5 pt-1 text-xs text-dark-espresso/75 leading-relaxed border-t border-warm-mocha/10 font-light">
+                            El café convencional suele generar picos bruscos de acidez gástrica y cortisol. Nuestras fórmulas combinan granos arábica selectos con extracto estandarizado de Ganoderma lucidum, un hongo adaptógeno milenario que alcaliniza la infusión, neutraliza el impacto digestivo y promueve energía celular limpia y prolongada.
+                        </div>
+                    </div>
+
+                    <div class="rounded-xl overflow-hidden bg-white border border-warm-mocha/15">
+                        <button type="button" onclick="toggleFaq(1)" class="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 focus:outline-none" aria-expanded="false" id="faq-btn-1">
+                            <span class="font-serif text-xs sm:text-sm font-semibold text-dark-espresso">
+                                ¿Cómo estimula la síntesis de colágeno si no contiene colágeno añadido?
+                            </span>
+                            <svg id="faq-icon-1" class="w-4 h-4 text-roasted-gold transform transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div id="faq-content-1" class="hidden px-4 sm:px-5 pb-5 pt-1 text-xs text-dark-espresso/75 leading-relaxed border-t border-warm-mocha/10 font-light">
+                            Nuestra formulación botánica actúa como un bioestimulador endógeno. El Ganoderma lucidum y sus fitonutrientes cofactores estimulan directamente los fibroblastos dérmicos para que tu propio organismo sintetice colágeno autónomo de máxima biocompatibilidad, sin requerir colágenos hidrolizados de origen animal.
+                        </div>
+                    </div>
+
+                    <div class="rounded-xl overflow-hidden bg-white border border-warm-mocha/15">
+                        <button type="button" onclick="toggleFaq(2)" class="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 focus:outline-none" aria-expanded="false" id="faq-btn-2">
+                            <span class="font-serif text-xs sm:text-sm font-semibold text-dark-espresso">
+                                ¿Puedo consumirlo diariamente y cuál es el momento ideal?
+                            </span>
+                            <svg id="faq-icon-2" class="w-4 h-4 text-roasted-gold transform transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div id="faq-content-2" class="hidden px-4 sm:px-5 pb-5 pt-1 text-xs text-dark-espresso/75 leading-relaxed border-t border-warm-mocha/10 font-light">
+                            Sí, su consumo es seguro y acumulativo. Las variedades de café (como Lingzhi 2 en 1 y Vita Café) son ideales por la mañana o media mañana. Las infusiones botánicas y el Té Rooibos, al carecer de cafeína y teína, son perfectos para el atardecer o antes de dormir para favorecer la relajación.
+                        </div>
+                    </div>
+
+                    <div class="rounded-xl overflow-hidden bg-white border border-warm-mocha/15">
+                        <button type="button" onclick="toggleFaq(3)" class="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 focus:outline-none" aria-expanded="false" id="faq-btn-3">
+                            <span class="font-serif text-xs sm:text-sm font-semibold text-dark-espresso">
+                                ¿Cómo se coordina el pedido y qué medios de pago aplican?
+                            </span>
+                            <svg id="faq-icon-3" class="w-4 h-4 text-roasted-gold transform transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div id="faq-content-3" class="hidden px-4 sm:px-5 pb-5 pt-1 text-xs text-dark-espresso/75 leading-relaxed border-t border-warm-mocha/10 font-light">
+                            La atención es 100% personalizada a través de nuestro canal verificado de WhatsApp (+51 938 455 644). Al seleccionar tu fórmula, se precarga tu mensaje y un asesor te confirmará stock, promociones y coordinará la entrega mediante transferencias o pasarelas bancarias.
+                        </div>
+                    </div>
+
+                    <div class="rounded-xl overflow-hidden bg-white border border-warm-mocha/15">
+                        <button type="button" onclick="toggleFaq(4)" class="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 focus:outline-none" aria-expanded="false" id="faq-btn-4">
+                            <span class="font-serif text-xs sm:text-sm font-semibold text-dark-espresso">
+                                ¿Realizan envíos a todo el Perú y cuánto tarda la entrega?
+                            </span>
+                            <svg id="faq-icon-4" class="w-4 h-4 text-roasted-gold transform transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div id="faq-content-4" class="hidden px-4 sm:px-5 pb-5 pt-1 text-xs text-dark-espresso/75 leading-relaxed border-t border-warm-mocha/10 font-light">
+                            Sí, enviamos a todo el Perú y trabajamos exclusivamente con <strong>Shalom</strong>, tanto en Lima Metropolitana como en provincias. En Lima, la entrega se realiza el mismo día. Para el resto del país, el envío demora entre 24 y 72 horas. Con tu número de orden de Shalom puedes ver el seguimiento de tu pedido en tiempo real.
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 6: CIERRE, ATENCIÓN Y CONTACTO OFICIAL -->
+        <section id="contacto" class="py-24 sm:py-32 bg-dark-espresso text-latte-cream relative border-t border-roasted-gold/20">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
+                <span class="text-[10px] font-bold uppercase tracking-[0.3em] text-roasted-gold block mb-3">
+                    TRANSFORMACIÓN Y BIENESTAR
+                </span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-normal text-latte-cream mb-4">
+                    Comienza tu transformación hoy
+                </h2>
+                <p class="text-xs sm:text-sm text-latte-cream/75 max-w-xl mx-auto mb-10 font-light leading-relaxed">
+                    Atención personalizada todos los días de 9:00 am a 6:00 pm. Entrega el mismo día en Lima y envíos a todo el Perú con Shalom.
+                </p>
+
+                <!-- Datos Formales -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left max-w-3xl mx-auto mb-10">
+                    <div class="p-5 rounded-2xl glass-dark">
+                        <span class="text-[9px] tracking-widest uppercase text-roasted-gold block mb-1">Razón Social</span>
+                        <strong class="text-xs text-latte-cream block font-semibold">Ganoderma Perú SAC</strong>
+                        <span class="text-[11px] text-latte-cream/60">RUC: 20614774291</span>
+                        <span class="text-[11px] text-latte-cream/60 block">DIGESA: P2987022N/NAATRD</span>
+                    </div>
+
+                    <div class="p-5 rounded-2xl glass-dark">
+                        <span class="text-[9px] tracking-widest uppercase text-roasted-gold block mb-1">Tienda Física</span>
+                        <strong class="text-xs text-latte-cream block font-semibold">Av. Javier Prado Este 1802</strong>
+                        <span class="text-[11px] text-latte-cream/60 block">San Borja, Lima</span>
+                        <span class="text-[11px] text-roasted-gold block mt-0.5">Todos los días: 9 am - 6 pm</span>
+                    </div>
+
+                    <div class="p-5 rounded-2xl glass-dark">
+                        <span class="text-[9px] tracking-widest uppercase text-roasted-gold block mb-1">Canal WhatsApp</span>
+                        <strong class="text-xs text-latte-cream block font-semibold">+51 938 455 644</strong>
+                        <span class="text-[11px] text-latte-cream/60 block">Envíos a todo el Perú</span>
+                        <span class="text-[11px] text-latte-cream/60 block">Lima mismo día &bull; Provincias 24-72 h</span>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/51938455644?text=Hola%20Ganoderma%20Perú,%20deseo%20asesoría%20personalizada%20y%20comprar%20fórmulas" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 px-8 py-3.5 rounded-full text-xs font-bold uppercase tracking-widest bg-roasted-gold text-dark-espresso hover:bg-roasted-gold-hover transition-all duration-300 shadow-luxury hover:scale-105">
+                    <span>Escribir al WhatsApp (+51 938 455 644)</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/51938455644?text=Hola%20Ganoderma%20Per%C3%BA,%20deseo%20asesor%C3%ADa%20personalizada" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp" class="fixed bottom-5 right-4 sm:right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-luxury flex items-center justify-center hover:scale-110 transition-transform duration-300">
+        <svg class="w-8 h-8" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.4 4 15.03c0 2.12.55 4.18 1.6 6L4 28l7.17-1.88a12 12 0 0 0 4.87 1.02h.01C22.68 27.14 28 21.74 28 15.1 28 11.9 26.75 8.9 24.5 6.64A11.9 11.9 0 0 0 16.04 3Zm0 21.97h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.22-3.74.98 1-3.65-.24-.38a9.9 9.9 0 0 1-1.52-5.3c0-5.5 4.48-9.97 10-9.97 2.66 0 5.17 1.04 7.05 2.92a9.9 9.9 0 0 1 2.92 7.06c0 5.5-4.49 9.94-9.96 9.94Zm5.46-7.46c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+    </a>
+
+    <!-- FOOTER INSTITUCIONAL Y LEGAL -->
+    <footer class="bg-[#0D0907] text-latte-cream border-t border-roasted-gold/15 pt-14 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-roasted-gold/10">
+
+                <div class="md:col-span-5 space-y-3">
+                    <img src="assets/brand/logo_gold.png" alt="Logotipo Ganoderma Perú" width="68" height="40" loading="lazy" class="h-10 w-auto object-contain">
+                    <p class="text-[11px] text-latte-cream/60 font-light leading-relaxed max-w-sm">
+                        Ganoderma Perú SAC comercializa bebidas botánicas funcionales y adaptógenos de alta pureza. Distribuidores independientes autorizados.
+                    </p>
+                    <p class="text-[10px] text-latte-cream/40">RUC: 20614774291 &bull; DIGESA: P2987022N/NAATRD &bull; Av. Javier Prado Este 1802, San Borja, Lima</p>
+                </div>
+
+                <div class="md:col-span-3 space-y-2">
+                    <h3 class="text-[10px] font-bold uppercase tracking-widest text-roasted-gold">Navegación</h3>
+                    <ul class="text-[11px] text-latte-cream/70 space-y-1.5">
+                        <li><a href="#esencia" class="hover:text-roasted-gold">Inicio</a></li>
+                        <li><a href="#coleccion" class="hover:text-roasted-gold">Catálogo de Fórmulas</a></li>
+                        <li><a href="#origen" class="hover:text-roasted-gold">Origen Bio</a></li>
+                        <li><a href="#testimonios" class="hover:text-roasted-gold">Testimonios</a></li>
+                        <li><a href="#contacto" class="hover:text-roasted-gold">Sede y Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-4 space-y-3">
+                    <h3 class="text-[10px] font-bold uppercase tracking-widest text-roasted-gold">Protección al Consumidor</h3>
+                    <button type="button" onclick="openReclamosModal()" class="inline-flex items-center gap-3 p-3 rounded-xl border border-roasted-gold/40 bg-dark-espresso hover:bg-roasted-gold/15 transition-all text-left">
+                        <div class="p-2 rounded-lg bg-roasted-gold/20 text-roasted-gold">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-latte-cream block">Libro de Reclamaciones Virtual</span>
+                            <span class="text-[9px] text-latte-cream/50 block">Conforme a la Ley N° 29571 &bull; Hoja de Reclamación</span>
+                        </div>
+                    </button>
+                    <div class="flex items-center gap-3 text-[10px] text-latte-cream/60">
+                        <button type="button" onclick="openLegalModal('terminos')" class="hover:text-roasted-gold underline">Términos</button>
+                        <span>&bull;</span>
+                        <button type="button" onclick="openLegalModal('privacidad')" class="hover:text-roasted-gold underline">Privacidad (Ley 29733)</button>
+                        <span>&bull;</span>
+                        <button type="button" onclick="openLegalModal('cookies')" class="hover:text-roasted-gold underline">Cookies</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-6 text-[10px] text-latte-cream/40 leading-relaxed font-light">
+                Aclaración Sanitaria y Legal: Los productos de Ganoderma Perú SAC corresponden a alimentos y suplementos funcionales botánicos. No constituyen medicamentos ni pretenden diagnosticar, tratar, curar ni prevenir enfermedades. Distribuidores independientes autorizados.
+            </div>
+
+            <div class="pt-4 flex flex-col sm:flex-row items-center justify-between text-[11px] text-latte-cream/50">
+                <p>&copy; 2026 Ganoderma Perú SAC. RUC: 20614774291. Todos los derechos reservados.</p>
+                <p class="mt-1 sm:mt-0 text-[10px]">Diseño Editorial Bio &bull; Fórmulas Adaptógenas</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL 1: FICHA TÉCNICA DE PRODUCTO -->
+    <!-- Aviso de producto agregado al carrito -->
+    <div id="cart-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-3 px-5 py-3 rounded-full bg-dark-espresso border border-roasted-gold/50 text-latte-cream text-xs shadow-2xl">
+        <span id="cart-toast-text"></span>
+        <a href="#cart-panel" class="font-bold uppercase tracking-widest text-roasted-gold hover:underline">Ver carrito</a>
+    </div>
+
+    <div id="product-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/85 backdrop-blur-md overflow-y-auto">
+        <div class="glass-dark max-w-2xl w-full rounded-2xl border border-roasted-gold/40 shadow-2xl p-6 sm:p-8 relative my-8">
+            <button type="button" onclick="closeProductModal()" class="absolute top-4 right-4 p-2 text-latte-cream/70 hover:text-roasted-gold transition-colors" aria-label="Cerrar">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-6 items-center">
+                <div class="sm:col-span-5 flex flex-col items-center justify-center bg-black/40 rounded-xl p-4 border border-roasted-gold/15">
+                    <img id="modal-img" src="" alt="" class="max-h-56 object-contain rounded-lg">
+                    <span id="modal-badge" class="mt-3 text-[9px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-roasted-gold text-dark-espresso"></span>
+                </div>
+                <div class="sm:col-span-7 space-y-3">
+                    <span id="modal-category" class="text-[9px] font-bold uppercase tracking-widest text-roasted-gold"></span>
+                    <h3 id="modal-title" class="font-serif text-2xl font-bold text-latte-cream"></h3>
+                    <p id="modal-subtitle" class="text-xs text-latte-cream/60 italic"></p>
+                    <p id="modal-price" class="text-base font-bold text-roasted-gold"></p>
+
+                    <div class="space-y-2 text-xs text-latte-cream/80 border-t border-roasted-gold/15 pt-3 font-light">
+                        <p id="modal-details"></p>
+                        <p class="text-latte-cream/60 text-[11px]"><strong class="text-latte-cream/80 font-normal">Preparación:</strong> <span id="modal-prep"></span></p>
+                        <p class="text-latte-cream/60 text-[11px]"><strong class="text-latte-cream/80 font-normal">Ingredientes:</strong> <span id="modal-ingredients"></span></p>
+                        <p id="modal-rs-row" class="hidden text-latte-cream/60 text-[11px]"><strong class="text-latte-cream/80 font-normal">Registro Sanitario:</strong> <span id="modal-rs"></span></p>
+                    </div>
+
+                    <div class="pt-2">
+                        <a id="modal-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-roasted-gold text-dark-espresso hover:bg-roasted-gold-hover transition-all">
+                            Comprar por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: LIBRO DE RECLAMACIONES VIRTUAL -->
+    <div id="reclamos-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/85 backdrop-blur-md overflow-y-auto">
+        <div class="glass-dark max-w-2xl w-full rounded-2xl border border-roasted-gold/40 shadow-2xl p-6 sm:p-8 relative my-8 max-h-[90vh] overflow-y-auto">
+            <button type="button" onclick="closeReclamosModal()" class="absolute top-4 right-4 p-2 text-latte-cream/70 hover:text-roasted-gold transition-colors" aria-label="Cerrar">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+
+            <div class="border-b border-roasted-gold/30 pb-4 mb-5 text-center">
+                <span class="text-[10px] font-bold uppercase tracking-widest text-roasted-gold block mb-1">REPÚBLICA DEL PERÚ &bull; LEY N° 29571</span>
+                <h2 class="font-serif text-2xl font-bold text-latte-cream">Libro de Reclamaciones Virtual</h2>
+                <p class="text-[11px] text-latte-cream/60 mt-0.5">Ganoderma Perú SAC &bull; RUC: 20614774291 &bull; Av. Javier Prado Este 1802, San Borja, Lima</p>
+                <div class="mt-2 text-[10px] text-roasted-gold">
+                    <span id="reclamo-correlativo">Hoja de Reclamación N°: REC-2026-0000</span> &bull; <span id="reclamo-fecha">Fecha: 31/10/2026</span>
+                </div>
+            </div>
+
+            <form id="reclamos-form" onsubmit="handleReclamoSubmit(event)" class="space-y-4 text-xs text-latte-cream/90">
+                <div class="space-y-3">
+                    <h3 class="font-bold text-[11px] uppercase tracking-wider text-roasted-gold">1. Identificación del Consumidor</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <input type="text" id="rec-nombres" required class="bg-black/40 border border-roasted-gold/30 rounded-lg px-3 py-2 text-latte-cream focus:outline-none" placeholder="Nombres y Apellidos *">
+                        <div class="grid grid-cols-2 gap-2">
+                            <select id="rec-tipodoc" class="bg-black/40 border border-roasted-gold/30 rounded-lg px-2 py-2 text-latte-cream">
+                                <option value="DNI">DNI</option>
+                                <option value="CE">CE</option>
+                                <option value="Pasaporte">Pasaporte</option>
+                                <option value="RUC">RUC</option>
+                            </select>
+                            <input type="text" id="rec-numdoc" required class="bg-black/40 border border-roasted-gold/30 rounded-lg px-3 py-2 text-latte-cream focus:outline-none" placeholder="N° Doc *">
+                        </div>
+                        <input type="tel" id="rec-telefono" required class="bg-black/40 border border-roasted-gold/30 rounded-lg px-3 py-2 text-latte-cream focus:outline-none" placeholder="Teléfono / WhatsApp *">
+                        <input type="email" id="rec-email" required class="bg-black/40 border border-roasted-gold/30 rounded-lg px-3 py-2 text-latte-cream focus:outline-none" placeholder="Correo Electrónico *">
+                        <input type="text" id="rec-domicilio" required class="sm:col-span-2 bg-black/40 border border-roasted-gold/30 rounded-lg px-3 py-2 text-latte-cream focus:outline-none" placeholder="Domicilio en Perú *">
+                    </div>
+                </div>
+
+                <div class="border-t border-roasted-gold/20 pt-3 space-y-3">
+                    <h3 class="font-bold text-[11px] uppercase tracking-wider text-roasted-gold">2. Identificación del Bien</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <div class="flex items-center gap-3">
+                            <label class="inline-flex items-center gap-1.5"><input type="radio" name="bien_tipo" value="Producto" checked><span>Producto</span></label>
+                            <label class="inline-flex items-center gap-1.5"><input type="radio" name="bien_tipo" value="Servicio"><span>Servicio</span></label>
+                        </div>
+                        <input type="number" step="0.01" id="rec-monto" class="bg-black/40 border border-roasted-gold/30 rounded-lg px-3 py-2 text-latte-cream" placeholder="Monto (S/)">
+                        <input type="text" id="rec-producto" required class="bg-black/40 border border-roasted-gold/30 rounded-lg px-3 py-2 text-latte-cream" placeholder="Producto/Servicio *">
+                    </div>
+                </div>
+
+                <div class="border-t border-roasted-gold/20 pt-3 space-y-3">
+                    <h3 class="font-bold text-[11px] uppercase tracking-wider text-roasted-gold">3. Detalle de Reclamación</h3>
+                    <div class="grid grid-cols-2 gap-3">
+                        <label class="p-2.5 rounded-lg border border-roasted-gold/30 bg-black/30 flex items-start gap-2 cursor-pointer">
+                            <input type="radio" name="reclamacion_tipo" value="RECLAMO" checked class="mt-0.5">
+                            <div><strong class="text-xs text-latte-cream block">RECLAMO</strong><span class="text-[9px] text-latte-cream/50">Disconformidad sobre productos.</span></div>
+                        </label>
+                        <label class="p-2.5 rounded-lg border border-roasted-gold/30 bg-black/30 flex items-start gap-2 cursor-pointer">
+                            <input type="radio" name="reclamacion_tipo" value="QUEJA" class="mt-0.5">
+                            <div><strong class="text-xs text-latte-cream block">QUEJA</strong><span class="text-[9px] text-latte-cream/50">Malestar por la atención.</span></div>
+                        </label>
+                    </div>
+                    <textarea id="rec-detalle" rows="2" required class="w-full bg-black/40 border border-roasted-gold/30 rounded-lg p-3 text-latte-cream focus:outline-none" placeholder="Detalle de los hechos *"></textarea>
+                    <textarea id="rec-pedido" rows="2" required class="w-full bg-black/40 border border-roasted-gold/30 rounded-lg p-3 text-latte-cream focus:outline-none" placeholder="Pedido concreto del consumidor *"></textarea>
+                    
+                    <div class="space-y-1.5 text-[10px] text-latte-cream/60">
+                        <label class="flex items-start gap-2"><input type="checkbox" required class="mt-0.5"><span>Declaro que los datos consignados son verdaderos conforme a la Ley N° 29571.</span></label>
+                        <label class="flex items-start gap-2"><input type="checkbox" required class="mt-0.5"><span>Autorizo el tratamiento de mis datos personales según la Ley N° 29733.</span></label>
+                    </div>
+                </div>
+
+                <div class="p-2.5 rounded-lg bg-black/30 border border-roasted-gold/20 text-[10px] text-latte-cream/60 leading-snug">
+                    * Plazo de respuesta legal: máximo quince (15) días hábiles improrrogables. Al enviar, recibirás una copia de tu hoja de reclamación en tu correo electrónico. La formulación del reclamo no impide acudir a otras vías de solución de controversias ni es requisito previo para interponer una denuncia ante el INDECOPI.
+                </div>
+
+                <div class="flex items-center justify-end gap-3 pt-2">
+                    <button type="button" onclick="closeReclamosModal()" class="px-4 py-2 rounded-full border border-latte-cream/20 text-[11px] uppercase tracking-wider">Cancelar</button>
+                    <button type="submit" class="px-6 py-2 rounded-full bg-roasted-gold text-dark-espresso font-bold text-[11px] uppercase tracking-wider hover:bg-roasted-gold-hover transition-all">Registrar Reclamo</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 3: LEGAL (TÉRMINOS / PRIVACIDAD / COOKIES) -->
+    <div id="legal-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/85 backdrop-blur-md overflow-y-auto">
+        <div class="glass-dark max-w-2xl w-full rounded-2xl border border-roasted-gold/40 shadow-2xl p-6 sm:p-8 relative my-8 max-h-[85vh] overflow-y-auto text-xs text-latte-cream/80 leading-relaxed font-light">
+            <button type="button" onclick="closeLegalModal()" class="absolute top-4 right-4 p-2 text-latte-cream/70 hover:text-roasted-gold transition-colors" aria-label="Cerrar">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <h2 id="legal-modal-title" class="font-serif text-xl font-bold text-roasted-gold mb-3 border-b border-roasted-gold/30 pb-2"></h2>
+            <div id="legal-modal-body" class="space-y-3"></div>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script>
+        const productsData = [{"id": 1, "name": "Lingzhi Black Coffee 2 en 1", "subtitle": "El Clásico Sin Azúcar", "category": "cafe", "categoryName": "Café Funcional", "badge": "Sin Azúcar", "image": "assets/products/1.webp", "price": "S/ 123.00", "desc": "Fórmula pura de café negro gourmet fermentado con extracto biodisponible de Ganoderma lucidum. Libre de azúcares y conservantes.", "details": "Café negro soluble de tueste medio infundido con extracto 100% puro de hongo Reishi (Ganoderma lucidum). Proporciona energía limpia y sostenida sin picos de cortisol ni acidez estomacal.", "prep": "Disolver 1 sobre en 150-200 ml de agua caliente a 85°C. Revolver suavemente. Consumo ideal: en ayunas o a media mañana.", "ingredients": "Café negro arábica instantáneo, extracto estandarizado de Ganoderma lucidum (Reishi)."}, {"id": 2, "name": "Pioir Chocolate Drink", "subtitle": "Chocolate Nutritivo con Ganoderma", "category": "chocolate", "categoryName": "Chocolate y Cacao", "badge": "Con Ganoderma", "image": "assets/products/2.webp", "price": "S/ 140.00", "desc": "Bebida de chocolate en sobres enriquecida con extracto de Ganoderma lucidum. Sabor suave y reconfortante para toda la familia.", "details": "Mezcla de cacao con extracto de Ganoderma lucidum, práctica para preparar en casa o en la oficina.", "prep": "Disolver 1 sobre en 180-200 ml de agua caliente o leche tibia. Revolver hasta integrar.", "ingredients": "Cacao, crema vegetal, extracto de Ganoderma lucidum."}, {"id": 3, "name": "Impulso Natural Cappuccino 8 en 1", "subtitle": "Caja de 20 sobres", "category": "cappuccino", "categoryName": "Cappuccino", "badge": "Promo 3 x S/ 109", "image": "assets/products/3.webp", "price": "S/ 50.00 (Promo: 3 x S/ 109)", "desc": "Cappuccino 8 en 1 con Ganoderma, pensado para impulsar tu bienestar diario con sabor cremoso.", "details": "Presentación en caja de 20 sobres de 21 gramos.", "prep": "Disolver 1 sobre en 150-180 ml de agua caliente. Mezclar bien.", "ingredients": "Café, crema vegetal, extracto de Ganoderma lucidum y mezcla botánica.", "rs": "P2987022N/NAATRD (titular: Alta Red Group SAC)"}, {"id": 4, "name": "Lingzhi Tea Latte DXN", "subtitle": "Té con Leche y Ganoderma", "category": "te", "categoryName": "Té e Infusiones", "badge": "Suave y Cremoso", "image": "assets/products/4.webp", "price": "S/ 156.00", "desc": "Mezcla instantánea de té con leche enriquecida con extracto de Ganoderma lucidum. Sabor suave y cremoso.", "details": "Presentación en bolsa con sobres individuales, ideal para cualquier momento del día.", "prep": "Disolver 1 sobre en 150-180 ml de agua caliente. Revolver suavemente.", "ingredients": "Té, crema vegetal, azúcar, extracto de Ganoderma lucidum."}, {"id": 5, "name": "Té Verde con Reishi", "subtitle": "Infusión Premium Herbal", "category": "te", "categoryName": "Té e Infusiones", "badge": "Infusión Premium", "image": "assets/products/5.webp", "price": "S/ 25.00", "desc": "Té verde premium con Reishi (Ganoderma lucidum), una infusión suave y herbal para acompañar tu día.", "details": "Caja de sobres de té verde con extracto de Reishi.", "prep": "Infundir 1 sobre en agua caliente a 85°C por 3 a 4 minutos.", "ingredients": "Té verde, extracto de Ganoderma lucidum."}, {"id": 6, "name": "GanoCoff Premium", "subtitle": "Café Funcional con Ganoderma", "category": "nutricion", "categoryName": "Nutrición Celular", "badge": "Promoción: 3 x S/ 99", "image": "assets/products/6.webp", "price": "S/ 45.00 (Promo: 3 x S/ 99)", "desc": "Café funcional premium con Ganoderma, Vitaminas A, B, C, D y E, Noni, Yacón y Ginseng. Una fórmula botánica para tu energía y bienestar diario.", "details": "Aclaración: este producto no contiene colágeno añadido. Es una formulación botánica con Ganoderma lucidum, vitaminas y extractos naturales.", "prep": "Mezclar 1 medida dosificadora en 200 ml de agua tibia o leche, en el desayuno o a media mañana.", "ingredients": "Extracto de Ganoderma lucidum, Vitamina A, B, C, D, E, extracto de Yacón, Noni y Ginseng panax.", "rs": "P2987022N/NAATRD (titular: Alta Red Group SAC)"}, {"id": 7, "name": "Cappuccino 3 en 1 Pioir", "subtitle": "Sabor Robusto y Equilibrado", "category": "cappuccino", "categoryName": "Cappuccino", "badge": "Más Vendido", "image": "assets/products/7.webp", "price": "S/ 125.00", "desc": "Fórmula clásica de café instantáneo con crema no láctea de origen vegetal y extracto puro de Ganoderma lucidum.", "details": "Equilibrio organoléptico perfecto entre cuerpo, dulzura balanceada y cremosidad. Sin colesterol ni grasas trans.", "prep": "Verter 1 sobre en una taza con 180 ml de agua caliente a 80°C. Batir enérgicamente para generar microespuma.", "ingredients": "Café premium, sustituto de crema vegetal, azúcar de caña refinada, extracto de Ganoderma lucidum."}, {"id": 8, "name": "Té de Pioir con Ganoderma", "subtitle": "Rooibos Sin Teína y Antioxidante", "category": "te", "categoryName": "Té e Infusiones", "badge": "Relax Nocturno", "image": "assets/products/8.webp", "price": "S/ 133.00", "desc": "Exclusiva infusión de Té Rojo Rooibos sudafricano con Ganoderma. Libre de teína, ideal para relajación y bienestar celular.", "details": "Rico en aspalatina y quercetina, flavonoides que combaten el estrés oxidativo celular sin perturbar el descanso nocturno.", "prep": "Infundir 1 sobre en 200 ml de agua caliente durante 5 minutos. Consumir antes de acostarse.", "ingredients": "Rooibos fermentado (Aspalathus linearis), extracto estandarizado de Ganoderma lucidum."}, {"id": 9, "name": "Café Pioir Black", "subtitle": "Vitalidad Máxima y Tostado Fino", "category": "cafe", "categoryName": "Café Funcional", "badge": "100% Arábica", "image": "assets/products/9.webp", "price": "S/ 125.00", "desc": "Café negro puro sin azúcar enriquecido con Reishi rojo. Aumenta la oxigenación celular y la claridad mental.", "details": "Selección de micro-lotes de café arábica con notas a chocolate amargo y frutos secos, sin amargor agresivo.", "prep": "1 sobre en 150 ml de agua recién hervida. Acompaña desayunos nutritivos o jornadas de alta exigencia.", "ingredients": "Café tostado soluble arábica, extracto de Ganoderma lucidum."}, {"id": 10, "name": "Café Lingzhi 3 en 1", "subtitle": "Cremosidad, Sabor y Energía", "category": "cafe", "categoryName": "Café Funcional", "badge": "Favorito Clásico", "image": "assets/products/10.webp", "price": "S/ 123.00", "desc": "La icónica fórmula de DXN que combina café arábica brasileño, crema vegetal de alta solubilidad y extracto de Lingzhi.", "details": "Suaviza el tránsito intestinal y proporciona una fuente energética libre de palpitaciones, acidez o pesadez.", "prep": "Disolver 1 sobre en 180 ml de agua caliente. Mezclar hasta obtener una textura homogénea y suave.", "ingredients": "Café soluble, crema vegetal (jarabe de glucosa, grasa vegetal hidrogenada controlada), azúcar de caña, extracto de Ganoderma."}, {"id": 11, "name": "Chocolate con Ganoderma", "subtitle": "Pioir ShokoRico Nutritivo", "category": "chocolate", "categoryName": "Chocolate y Cacao", "badge": "Nutrición Familiar", "image": "assets/products/11.webp", "price": "S/ 140.00", "desc": "Fórmula gourmet de cacao fino de aroma y malta con extracto de Ganoderma lucidum. Placer nutritivo para toda la familia.", "details": "Aporta teobromina para el balance anímico y magnesio orgánico que apoya el sistema muscular y la vitalidad general.", "prep": "Disolver 1 sobre en 200 ml de agua caliente o leche tibia vegetal. Batir vigorosamente.", "ingredients": "Cacao fino de aroma, extracto de malta, crema vegetal, extracto de Ganoderma lucidum."}, {"id": 12, "name": "Coffee Extreme 8 en 1", "subtitle": "Sabor Intenso Diario", "category": "cafe", "categoryName": "Café Funcional", "badge": "Promo 3 x S/ 109", "image": "assets/products/12.webp", "price": "S/ 70.00 (Promo: 3 x S/ 109)", "desc": "Para paladares exigentes que buscan un perfil aromático intenso y profundo con los beneficios antioxidantes del Ganoderma.", "details": "Caja de 30 sachets de 5 gramos. Elaborado con granos de café arábica seleccionados y tostado intenso, balanceado con triterpenos bioactivos que neutralizan radicales libres.", "prep": "Verter el contenido de un sobre en 200 ml de agua a 90°C. Endulzar al gusto con stevia si se desea.", "ingredients": "Café arábica de tueste oscuro soluble, extracto orgánico de Ganoderma lucidum."}, {"id": 13, "name": "Cappuccino Lata 600g", "subtitle": "Máximo Rendimiento Gourmet", "category": "cappuccino", "categoryName": "Cappuccino", "badge": "Promo 3 x S/ 129", "image": "assets/products/13.webp", "price": "S/ 80.00 (Promo: 3 x S/ 129)", "desc": "Presentación institucional de 600 gramos para amantes del cappuccino diario que buscan máximo rendimiento y frescura.", "details": "Envase hermético con precinto de seguridad que preserva el aroma volátil de los aceites esenciales del café y Reishi.", "prep": "2 cucharadas colmadas (25g) en una taza de 200 ml de agua caliente.", "ingredients": "Café arábica deshidratado, crema botánica, extracto de Ganoderma lucidum, vainilla natural."}, {"id": 14, "name": "Vita Café DXN", "subtitle": "Potencia y Vigor Diario", "category": "cafe", "categoryName": "Café Funcional", "badge": "Vigorizante", "image": "assets/products/14.webp", "price": "S/ 156.00", "desc": "Sinergia adaptógena avanzada que combina café gourmet con Ganoderma lucidum, Ginseng panax y Tongkat Ali.", "details": "Bebida adaptógena de alta potencia diseñada para optimizar el rendimiento físico, la resistencia celular y el enfoque cognitivo continuo.", "prep": "Disolver 1 sobre en 180 ml de agua caliente. Tomar preferentemente por la mañana o 30 minutos antes del entrenamiento.", "ingredients": "Café gourmet, extracto de Ganoderma lucidum, extracto de Ginseng, Tongkat Ali, crema vegetal baja en lípidos."}, {"id": 15, "name": "Pioir C'real Spirulina", "subtitle": "Nutrición y Vitalidad Celular", "category": "nutricion", "categoryName": "Nutrición Celular", "badge": "Superalimento", "image": "assets/products/15.webp", "price": "S/ 133.00", "desc": "Microalga Arthrospira platensis deshidratada enriquecida con cereal integral. Fuente excepcional de clorofila y proteínas.", "details": "Contiene más de 65% de proteína vegetal biodisponible, ficocianina inmunomoduladora, hierro quelado y vitaminas del complejo B.", "prep": "Consumir 1 sobre mezclado con yogur natural, leche de almendras, batidos de frutas o agua tibia.", "ingredients": "Cereal integral, polvo puro de Spirulina platensis certificada, extracto de malta natural."}, {"id": 16, "name": "Cappuccino Lata 350g", "subtitle": "Formato Económico y Cremoso", "category": "cappuccino", "categoryName": "Cappuccino", "badge": "Promo 4 x S/ 109", "image": "assets/products/16.webp", "price": "S/ 45.00 (Promo: 4 x S/ 109)", "desc": "Mezcla instantánea en polvo para preparar cappuccino espumoso y aromático enriquecido con Ganoderma lucidum.", "details": "Presentación hermética en lata de 350 gramos. Textura cremosa, equilibrada entre el café selecto y la suavidad vegetal gourmet.", "prep": "Disolver 2 cucharadas (20g) en 150 ml de agua caliente o leche vegetal caliente.", "ingredients": "Café gourmet, crema botánica vegetal, extracto de Ganoderma lucidum, canela amazónica."}, {"id": 17, "name": "Cappuccino Premium 10 en 1", "subtitle": "Fórmula Multicompuesta Integral", "category": "cappuccino", "categoryName": "Cappuccino", "badge": "Promo 3 x S/ 129", "image": "assets/products/17.webp", "price": "S/ 80.00 (Promo: 3 x S/ 129)", "desc": "La máxima expresión botánica: café, Ganoderma, Ginseng, Cordyceps, Maca andina y micronutrientes.", "details": "Caja de 20 sobres de 21 gramos. Diseñado para profesionales y deportistas que demandan oxigenación celular profunda, vigor y resistencia integral.", "prep": "1 sobre en 200 ml de agua tibia o caliente. Consumir durante la mañana para rendimiento prolongado.", "ingredients": "Café gourmet, extracto de Ganoderma, extracto de Cordyceps sinensis, Ginseng, Maca roja gelatinizada, crema vegetal."}, {"id": 18, "name": "Cappuccino Premium 8 en 1", "subtitle": "Caja de 20 Sobres", "category": "cappuccino", "categoryName": "Cappuccino", "badge": "Promo 3 x S/ 109", "image": "assets/products/cappuccino-8en1-caja.webp", "price": "S/ 70.00 (Promo: 3 x S/ 109)", "desc": "Cappuccino instantáneo 8 en 1 con Ganoderma, en práctica presentación de 20 sobres para tu día a día.", "details": "Mezcla en polvo con base de café, algarrobina, tocosh, moringa, Ganoderma, fibra soluble, almendra, yacón y ginseng. Caja de 20 sobres de 21 gramos.", "prep": "Disolver 1 sobre en 150-180 ml de agua caliente. Mezclar bien y disfrutar.", "ingredients": "Café, algarrobina, tocosh, moringa, extracto de Ganoderma, fibra soluble, almendra, yacón, ginseng, stevia, vitaminas y minerales."}, {"id": 19, "name": "Pioir LatteRico", "subtitle": "Café con Leche y Ganoderma", "category": "cappuccino", "categoryName": "Cappuccino", "badge": "Cremoso", "image": "assets/products/pioir-latterico.webp", "price": "S/ 133.00", "desc": "Premezcla de café con leche enriquecida con extracto de Ganoderma lucidum. Sabor suave y cremoso.", "details": "Presentación en caja de sobres individuales, ideal para preparar en casa o en la oficina.", "prep": "Disolver 1 sobre en 150-180 ml de agua caliente. Revolver hasta integrar.", "ingredients": "Café, leche en polvo, azúcar, extracto de Ganoderma lucidum."}, {"id": 20, "name": "Pioir MochaRico", "subtitle": "Café con Cacao y Ganoderma", "category": "cafe", "categoryName": "Café Funcional", "badge": "Café y Cacao", "image": "assets/products/pioir-mocharico.webp", "price": "S/ 133.00", "desc": "Premezcla de café con cacao y extracto de Ganoderma lucidum, con el equilibrio perfecto entre café y chocolate.", "details": "Presentación en caja de sobres individuales con sabor mocha.", "prep": "Disolver 1 sobre en 150-180 ml de agua caliente. Revolver y disfrutar.", "ingredients": "Café, cacao, azúcar, extracto de Ganoderma lucidum."}, {"id": 21, "name": "Cocozhi DXN", "subtitle": "Bebida de Cacao con Ganoderma", "category": "chocolate", "categoryName": "Chocolate y Cacao", "badge": "Cacao Premium", "image": "assets/products/cocozhi.webp", "price": "S/ 156.00", "desc": "Mezcla para preparar bebida de cacao con extracto de Ganoderma. Sabor intenso y reconfortante.", "details": "Presentación en bolsa familiar de sobres individuales.", "prep": "Disolver 1 sobre en 150-180 ml de agua caliente o leche tibia. Mezclar bien.", "ingredients": "Cacao, azúcar, crema vegetal, extracto de Ganoderma."}, {"id": 22, "name": "Spirulina Cereal DXN", "subtitle": "Cereal Nutritivo con Spirulina", "category": "nutricion", "categoryName": "Nutrición Celular", "badge": "Superalimento", "image": "assets/products/spirulina-cereal-dxn.webp", "price": "S/ 272.00", "desc": "Cereal preparado a base de trigo con Spirulina, para un desayuno nutritivo y práctico.", "details": "Presentación en bolsa de sobres individuales.", "prep": "Disolver 1 sobre en agua caliente o leche tibia. Revolver hasta integrar.", "ingredients": "Trigo, Spirulina, cereales y otros ingredientes naturales."}, {"id": 23, "name": "Reskine Collagen Drink", "subtitle": "Colágeno Bebible con Ganoderma", "category": "nutricion", "categoryName": "Nutrición Celular", "badge": "Gano Plus", "image": "assets/products/reskine-collagen.webp", "price": "S/ 234.00", "desc": "Colágeno bebible en sobres individuales, con frutos rojos y Ganoderma, de la línea Gano Plus.", "details": "Presentación en caja de sobres líquidos listos para consumir.", "prep": "Consumir 1 sobre al día directamente o mezclado con agua fría.", "ingredients": "Colágeno, extracto de Ganoderma, frutos rojos y otros ingredientes naturales."}];
+        let currentProducts = [...productsData];
+        let activeIndex = 0;
+
+        // Video de la sección Origen: solo se descarga y reproduce al acercarse
+        (function () {
+            const v = document.getElementById('coffee-video');
+            if (!v || !('IntersectionObserver' in window)) { if (v) { v.querySelector('source').src = v.querySelector('source').dataset.src; v.load(); v.play().catch(() => {}); } return; }
+            new IntersectionObserver((es, o) => es.forEach(e => {
+                if (e.isIntersecting) { const src = v.querySelector('source'); src.src = src.dataset.src; v.load(); v.play().catch(() => {}); o.disconnect(); }
+            }), { rootMargin: '300px' }).observe(v);
+        })();
+
+        // ==========================================
+        // MEDICIÓN: META PIXEL (solo si el visitante acepta)
+        // ==========================================
+        const META_PIXEL_ID = '2070151043887943';
+        function loadMetaPixel() {
+            if (window.fbq || window.__pixelLoaded) return;
+            window.__pixelLoaded = true;
+            !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+            fbq('init', META_PIXEL_ID);
+            fbq('track', 'PageView');
+        }
+        function trackPixel(name, data) { try { if (window.fbq) fbq('track', name, data || {}); } catch (e) {} }
+        // Clics a WhatsApp: pedido del carrito = InitiateCheckout, resto = Contact
+        document.addEventListener('click', function (ev) {
+            const a = ev.target.closest && ev.target.closest('a[href*="wa.me"]');
+            if (!a) return;
+            if (a.id === 'cart-buy') trackPixel('InitiateCheckout', { currency: 'PEN', value: window.__cartTotal || 0 });
+            else trackPixel('Contact');
+        });
+
+        // ==========================================
+        // 0. GESTIÓN DEL MODAL DE BIENVENIDA / CONSENTIMIENTO
+        // ==========================================
+        function confirmWelcomeConsent(type) {
+            try { localStorage.setItem('ganoderma_consent_v1', type); } catch (e) {}
+            if (type === 'all') loadMetaPixel();
+            const modal = document.getElementById('welcome-consent-modal');
+            modal.style.opacity = '0';
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        // Si ya aceptó anteriormente, ocultar de inmediato
+        let __consent = null; try { __consent = localStorage.getItem('ganoderma_consent_v1'); } catch (e) {}
+        if (__consent === 'all') loadMetaPixel();
+        if (__consent) {
+            const welcomeModal = document.getElementById('welcome-consent-modal');
+            if (welcomeModal) welcomeModal.classList.add('hidden');
+        }
+
+        // ==========================================
+        // 1. HERO — SELECTOR CURVO DE PRODUCTOS (scroll + arrastre + teclado)
+        // ==========================================
+        (function () {
+            const section = document.getElementById('esencia');
+            if (!section) return;
+
+            const frame = document.getElementById('rt-frame');
+            const clip = document.getElementById('rt-clip');
+            const bg = document.getElementById('rt-bg');
+            const wheel = document.getElementById('rt-wheel');
+            const origin = document.getElementById('rt-origin');
+            const statusEl = document.getElementById('rt-status');
+            const prevBtn = document.getElementById('rt-prev');
+            const nextBtn = document.getElementById('rt-next');
+            const pauseBtn = document.getElementById('rt-pause');
+            const replayBtn = document.getElementById('rt-replay');
+
+            // Orden de la lista: el progreso de scroll va de (n-1) a 0, así que el último ítem es el primero que se ve.
+            const ITEMS_ALL = [
+                { label: 'Pioir MochaRico',       name: 'Pioir MochaRico: café con cacao y Ganoderma', img: 'assets/hero/pioir-mocharico.webp',       pos: '60% 50%', desktopOnly: true },
+                { label: 'Lingzhi Coffee',       name: 'DXN Lingzhi Coffee 3 en 1',                   img: 'assets/hero/lingzhi-coffee-3en1.webp',   pos: '78% 50%' },
+                { label: 'Lingzhi Tea Latte',     name: 'Lingzhi Tea Latte DXN',                       img: 'assets/hero/lingzhi-tea-latte.webp',     pos: '72% 50%' },
+                { label: 'Coffee Extreme',       name: 'Coffee Extreme 8 en 1',                       img: 'assets/hero/coffee-extreme-8en1.webp',   pos: '58% 50%' },
+                { label: 'Impulso Natural',     name: 'Impulso Natural Cappuccino 8 en 1',           img: 'assets/hero/impulso-natural-8en1.webp',  pos: '78% 50%' },
+                { label: 'GanoCoff Premium',    name: 'GanoCoff Premium',                          img: 'assets/hero/ganocoffee-premium.webp',    pos: '85% 50%' }
+            ];
+            const isPhone = window.matchMedia('(max-width: 639px)').matches;
+            const ITEMS = ITEMS_ALL.filter(it => !(it.desktopOnly && isPhone)); // MochaRico solo en escritorio
+            const N = ITEMS.length;
+            const COPIES = 3;
+            const PITCH = 5.25;            // unidades de diseño entre etiquetas
+            const WHEEL_RATE = 10;         // suavizado exponencial (1/s) de la rueda
+            const BG_RATE = 15;            // suavizado exponencial (1/s) del fondo
+            const FRAME_MS = 1000 / 30;    // tope de 30 fps
+            const rmQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+            const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+            const mod = (v, m) => ((v % m) + m) % m;
+
+            const state = {
+                manual: 0, pos: 0, scrollIdx: N - 1, progress: 0, sel: -1,
+                bgY: 0, introT: 0, ready: false, paused: false, visible: true,
+                reduced: rmQuery.matches, u: 20, destroyed: false
+            };
+            let raf = 0, last = 0, drag = null, suppressClick = false, shownIdx = -1;
+
+            frame.classList.add('is-loading');
+            clip.style.clipPath = 'inset(10%)';
+
+            // ---------- Fondo: capas de imagen (se muestran solo tras decodificar) ----------
+            const imgs = ITEMS.map((it, i) => {
+                const el = new Image();
+                el.alt = '';
+                el.decoding = 'async';
+                el.style.objectPosition = it.pos;
+                if (i === ITEMS.length - 1) el.src = it.img;          // la primera foto visible carga ya
+                else { const go = () => { if (!el.getAttribute('src')) el.src = it.img; }; if (window.requestIdleCallback) requestIdleCallback(go, { timeout: 3000 }); else setTimeout(go, 1800); }
+                el._ok = false;
+                bg.appendChild(el);
+                return el;
+            });
+
+            // ---------- Etiquetas: 3 copias de la lista = 21 botones accesibles ----------
+            const labels = [];
+            for (let k = 0; k < COPIES; k++) {
+                for (let i = 0; i < N; i++) {
+                    const b = document.createElement('button');
+                    b.type = 'button';
+                    b.className = 'rt-label';
+                    b.textContent = ITEMS[i].label;
+                    b.setAttribute('aria-label', ITEMS[i].name);
+                    b.dataset.i = String(i);
+                    origin.appendChild(b);
+                    labels.push({ el: b, i, raw: i + k * N });
+                }
+            }
+
+            // ---------- Estado derivado ----------
+            function computeProgress() {
+                const travel = section.offsetHeight - frame.offsetHeight;
+                const rect = section.getBoundingClientRect();
+                const p = travel > 0 ? clamp(-rect.top / travel, 0, 1) : 0;
+                return { p, travel };
+            }
+            function targetL() { return state.scrollIdx + state.manual; }
+            function shortest(i, from) { return mod(i - from + N / 2, N) - N / 2; }
+
+            function updateScrollInputs() {
+                const { p } = computeProgress();
+                state.progress = state.reduced ? 0 : p;
+                state.scrollIdx = state.reduced ? N - 1 : (1 - p) * (N - 1);
+            }
+
+            // ---------- Render ----------
+            function render() {
+                const u = state.u;
+                const L = targetL();
+                const sel = mod(Math.round(L), N);
+                let nearest = -1, nearestAbs = Infinity;
+
+                for (let n = 0; n < labels.length; n++) {
+                    const lb = labels[n];
+                    const d = mod(lb.raw - state.pos + 1.5 * N, COPIES * N) - 1.5 * N;
+                    const ad = Math.abs(d);
+                    const x = (0.55 * d * d + 1.5 * ad) * u;
+                    const y = PITCH * d * u;
+                    const fade = clamp(1 - (ad - 2.0) / 1.0, 0, 1);
+                    const base = lb.i === sel ? 1 : 0.45;
+                    lb.el.style.transform = 'translate3d(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px,0) translateY(-50%)';
+                    lb.el.style.opacity = (fade * base).toFixed(3);
+                    lb.el.style.pointerEvents = fade > 0.05 ? 'auto' : 'none';
+                    lb._ad = ad;
+                    if (lb.i === sel && ad < nearestAbs) { nearestAbs = ad; nearest = n; }
+                }
+
+                if (sel !== state.sel) {
+                    state.sel = sel;
+                    for (let n = 0; n < labels.length; n++) {
+                        if (n === nearest) labels[n].el.setAttribute('aria-current', 'true');
+                        else labels[n].el.removeAttribute('aria-current');
+                    }
+                    showImage(sel);
+                    statusEl.textContent = 'Producto ' + (N - sel) + ' de ' + N + ': ' + ITEMS[sel].name;
+                } else if (nearest >= 0 && !labels[nearest].el.hasAttribute('aria-current')) {
+                    labels.forEach(l => l.el.removeAttribute('aria-current'));
+                    labels[nearest].el.setAttribute('aria-current', 'true');
+                }
+
+                bg.style.transform = 'translate3d(0,' + state.bgY.toFixed(2) + 'px,0)';
+                const inset = state.reduced ? 0 : 10 * (1 - (1 - Math.pow(1 - clamp(state.introT, 0, 1), 3)));
+                clip.style.clipPath = 'inset(' + inset.toFixed(3) + '%)';
+            }
+
+            function showImage(i) {
+                if (shownIdx === i) return;
+                const el = imgs[i];
+                if (!el.getAttribute('src')) el.src = ITEMS[i].img;
+                const apply = () => {
+                    if (state.sel !== i) return;            // la selección ya cambió
+                    imgs.forEach((m, k) => m.classList.toggle('is-on', k === i));
+                    shownIdx = i;
+                };
+                if (el._ok) { apply(); return; }
+                if (el._failed) return;
+                const ready = () => { if (el._ok) return; el._ok = true; apply(); };
+                el.addEventListener('error', () => { el._failed = true; console.error('No se pudo cargar: ' + ITEMS[i].img); }, { once: true });
+                (el.decode ? el.decode() : Promise.reject()).then(ready).catch(() => {
+                    if (el.complete && el.naturalWidth) ready(); else el.addEventListener('load', ready, { once: true });
+                });
+            }
+
+            // ---------- Bucle (30 fps, se detiene al estar en reposo) ----------
+            function bgTarget() {
+                const { travel } = computeProgress();
+                return state.reduced ? 0 : -0.12 * state.progress * travel;
+            }
+            function tick(now) {
+                raf = 0;
+                if (state.destroyed || !state.visible || document.hidden) return;
+                if (now - last < FRAME_MS - 1) { raf = requestAnimationFrame(tick); return; }
+                const dt = clamp((now - last) / 1000, 0.001, 0.1);
+                last = now;
+
+                const instant = state.reduced || state.paused;
+                const L = targetL();
+                const bgT = bgTarget();
+                if (instant) {
+                    state.pos = L; state.bgY = bgT; state.introT = 1;
+                } else {
+                    state.pos += (L - state.pos) * (1 - Math.exp(-WHEEL_RATE * dt));
+                    state.bgY += (bgT - state.bgY) * (1 - Math.exp(-BG_RATE * dt));
+                    if (state.ready && state.introT < 1) state.introT = Math.min(1, state.introT + dt / 1.1);
+                }
+                render();
+
+                const settled = Math.abs(L - state.pos) < 0.0008 && Math.abs(bgT - state.bgY) < 0.05 && state.introT >= 1;
+                if (!settled) raf = requestAnimationFrame(tick);
+                else { state.pos = L; state.bgY = bgT; render(); }
+            }
+            function kick() {
+                if (state.destroyed || raf || !state.visible || document.hidden) return;
+                raf = requestAnimationFrame(tick);
+            }
+
+            // ---------- Interacciones ----------
+            function goTo(targetIndexLogical, immediate) {
+                state.manual = targetIndexLogical - state.scrollIdx;
+                if (immediate) state.pos = targetIndexLogical;
+                kick();
+            }
+            function step(dir) { goTo(Math.round(targetL()) + dir); }
+
+            function onScroll() { updateScrollInputs(); kick(); }
+
+            function onLabelClick(e) {
+                if (suppressClick) return;
+                const b = e.target.closest('.rt-label');
+                if (!b) return;
+                const i = +b.dataset.i;
+                const cur = Math.round(targetL());
+                goTo(cur + shortest(i, mod(cur, N)));
+            }
+            function onLabelFocus(e) {
+                const b = e.target.closest('.rt-label');
+                if (!b) return;
+                const i = +b.dataset.i;
+                const cur = Math.round(targetL());
+                goTo(cur + shortest(i, mod(cur, N)), true);   // centra de inmediato
+                wheel.scrollTop = 0; wheel.scrollLeft = 0;
+                frame.scrollTop = 0; frame.scrollLeft = 0;
+                render();
+            }
+            function onWheelScroll() { wheel.scrollTop = 0; wheel.scrollLeft = 0; }
+
+            function onKey(e) {
+                if (!e.target.classList || !e.target.classList.contains('rt-label')) return;
+                let dir = 0;
+                if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') dir = -1;
+                else if (e.key === 'ArrowDown' || e.key === 'ArrowRight') dir = 1;
+                if (!dir) return;
+                e.preventDefault();
+                step(dir);
+                render();
+                const sel = mod(Math.round(targetL()), N);
+                const cand = labels.filter(l => l.i === sel).sort((a, b) => a._ad - b._ad)[0];
+                if (cand) cand.el.focus({ preventScroll: true });
+            }
+
+            function onPointerDown(e) {
+                if (e.pointerType === 'mouse' && e.button !== 0) return;
+                if (drag) return;
+                drag = { id: e.pointerId, startY: e.clientY, lastY: e.clientY, active: false };
+            }
+            function onPointerMove(e) {
+                if (!drag || e.pointerId !== drag.id) return;
+                if (!drag.active) {
+                    if (Math.abs(e.clientY - drag.startY) < 4) return;
+                    drag.active = true;
+                    suppressClick = true;
+                    try { wheel.setPointerCapture(e.pointerId); } catch (_) {}
+                    wheel.classList.add('is-drag');
+                }
+                const dy = e.clientY - drag.lastY;
+                drag.lastY = e.clientY;
+                state.manual += -dy / (PITCH * state.u);
+                kick();
+                e.preventDefault();
+            }
+            function endDrag(e) {
+                if (!drag || (e && e.pointerId !== drag.id)) return;
+                const wasActive = drag.active;
+                try { if (wheel.hasPointerCapture(drag.id)) wheel.releasePointerCapture(drag.id); } catch (_) {}
+                drag = null;
+                wheel.classList.remove('is-drag');
+                if (wasActive) {
+                    goTo(Math.round(targetL()));             // ajusta al índice más cercano
+                    setTimeout(() => { suppressClick = false; }, 0);
+                }
+            }
+
+            function setPaused(p) {
+                state.paused = p;
+                pauseBtn.textContent = p ? 'Reproducir' : 'Pausa';
+                pauseBtn.setAttribute('aria-pressed', String(p));
+                kick();
+            }
+            function replay() {
+                state.manual = 0;
+                updateScrollInputs();
+                state.pos = targetL() + 3;
+                state.introT = 0;
+                kick();
+            }
+
+            // ---------- Medición, visibilidad y movimiento reducido ----------
+            const ro = new ResizeObserver(() => {
+                const w = frame.clientWidth || 1000;
+                state.u = clamp(w / 72, 14, 20);
+                frame.style.setProperty('--rt-u', state.u.toFixed(2) + 'px');
+                updateScrollInputs();
+                kick();
+            });
+            const io = new IntersectionObserver(entries => {
+                state.visible = entries[0].isIntersecting;
+                if (state.visible) { updateScrollInputs(); kick(); }
+            }, { threshold: 0 });
+            function onVisibility() { if (!document.hidden) { updateScrollInputs(); kick(); } }
+            function onReduced() { state.reduced = rmQuery.matches; updateScrollInputs(); kick(); }
+
+            const onPrev = () => step(1);
+            const onNext = () => step(-1);
+            const onPause = () => setPaused(!state.paused);
+
+            wheel.addEventListener('click', onLabelClick);
+            wheel.addEventListener('focusin', onLabelFocus);
+            wheel.addEventListener('scroll', onWheelScroll);
+            wheel.addEventListener('keydown', onKey);
+            wheel.addEventListener('pointerdown', onPointerDown);
+            wheel.addEventListener('pointermove', onPointerMove);
+            wheel.addEventListener('pointerup', endDrag);
+            wheel.addEventListener('pointercancel', endDrag);
+            wheel.addEventListener('lostpointercapture', endDrag);
+            prevBtn.addEventListener('click', onPrev);
+            nextBtn.addEventListener('click', onNext);
+            pauseBtn.addEventListener('click', onPause);
+            replayBtn.addEventListener('click', replay);
+            window.addEventListener('scroll', onScroll, { passive: true });
+            document.addEventListener('visibilitychange', onVisibility);
+            if (rmQuery.addEventListener) rmQuery.addEventListener('change', onReduced);
+            ro.observe(frame);
+            io.observe(section);
+
+            // ---------- Listo en cuanto la primera foto visible se decodifica (las demás cargan después) ----------
+            const timeout = new Promise(r => setTimeout(r, 6000));
+            const firstImg = imgs[N - 1];
+            Promise.race([
+                firstImg.decode().then(() => { firstImg._ok = true; }).catch(() => { firstImg._failed = true; }),
+                timeout
+            ]).then(() => {
+                if (state.destroyed) return;
+                updateScrollInputs();
+                state.pos = targetL();
+                state.bgY = bgTarget();
+                state.ready = true;
+                state.introT = state.reduced ? 1 : 0;
+                frame.classList.remove('is-loading');
+                render();
+                kick();
+            });
+
+            function destroy() {
+                state.destroyed = true;
+                if (raf) cancelAnimationFrame(raf);
+                ro.disconnect(); io.disconnect();
+                window.removeEventListener('scroll', onScroll);
+                document.removeEventListener('visibilitychange', onVisibility);
+                if (rmQuery.removeEventListener) rmQuery.removeEventListener('change', onReduced);
+                wheel.replaceWith(wheel.cloneNode(false));
+                prevBtn.removeEventListener('click', onPrev);
+                nextBtn.removeEventListener('click', onNext);
+                pauseBtn.removeEventListener('click', onPause);
+                replayBtn.removeEventListener('click', replay);
+            }
+            section._rt = { state, destroy, step, replay, setPaused };
+        })();
+
+
+        // ==========================================
+        // 2. 3D COVERFLOW RESPONSIVO FLUIDO (CELULAR Y PC)
+        // ==========================================
+        const track = document.getElementById('stage-track');
+        const viewport = document.getElementById('carousel-viewport');
+        const indicator = document.getElementById('carousel-indicator');
+        const dotsContainer = document.getElementById('carousel-dots');
+
+        function setupCards() {
+            track.innerHTML = '';
+            dotsContainer.innerHTML = '';
+            const n = currentProducts.length;
+            if (n === 0) return;
+
+            currentProducts.forEach((p, i) => {
+                const card = document.createElement('div');
+                card.className = 'stage-card rounded-2xl glass-dark border border-roasted-gold/30 p-4 sm:p-5 flex flex-col justify-between items-center text-center cursor-pointer shadow-xl';
+                card.dataset.index = i;
+                card.draggable = true;
+                card.addEventListener('dragstart', (ev) => {
+                    isMouseDown = false;
+                    ev.dataTransfer.setData('text/plain', String(p.id));
+                    ev.dataTransfer.effectAllowed = 'copy';
+                    document.getElementById('cart-dropzone').classList.add('cart-drop-ready');
+                });
+                card.addEventListener('dragend', () => {
+                    document.getElementById('cart-dropzone').classList.remove('cart-drop-ready', 'cart-drop-over');
+                });
+
+                const waUrl = `https://wa.me/51938455644?text=${encodeURIComponent('Hola Ganoderma Perú, deseo comprar el producto: ' + p.name + ' (' + p.price + ')')}`;
+
+                card.innerHTML = `
+                    <div class="w-full flex items-center justify-between text-[9px] uppercase tracking-wider text-latte-cream/70 pb-2 border-b border-roasted-gold/15">
+                        <span class="text-roasted-gold font-bold truncate max-w-[120px]">${p.categoryName}</span>
+                        <span class="px-2 py-0.5 rounded-full bg-roasted-gold/20 text-roasted-gold font-semibold shrink-0">${p.badge}</span>
+                    </div>
+
+                    <div class="relative w-full h-32 sm:h-36 flex items-center justify-center my-2 bg-black/40 rounded-xl p-2 border border-roasted-gold/10 overflow-hidden group">
+                        <img src="${p.image}" alt="${p.name}" width="128" height="128" decoding="async" draggable="false" class="max-h-28 sm:max-h-32 object-contain transition-transform duration-300 group-hover:scale-108" loading="lazy">
+                        <button type="button" onclick="event.stopPropagation(); addToCart(${p.id});" class="absolute top-1.5 right-1.5 w-8 h-8 rounded-full bg-roasted-gold text-dark-espresso text-lg font-bold leading-none flex items-center justify-center shadow-md hover:bg-roasted-gold-hover hover:scale-110 transition-all" aria-label="Agregar ${p.name} al carrito" title="Agregar al carrito">+</button>
+                    </div>
+
+                    <div class="w-full space-y-1 my-1">
+                        <h4 class="font-serif text-sm sm:text-base font-bold text-latte-cream leading-snug line-clamp-2 h-10 flex items-center justify-center px-1">${p.name}</h4>
+                        <p class="text-xs sm:text-sm text-roasted-gold font-bold">${p.price}</p>
+                    </div>
+
+                    <div class="w-full pt-2 border-t border-roasted-gold/15 grid grid-cols-2 gap-2">
+                        <button type="button" onclick="event.stopPropagation(); openProductModal(${p.id});" class="py-2 px-2 rounded-xl border border-roasted-gold/40 text-latte-cream hover:text-roasted-gold hover:border-roasted-gold text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider transition-all">
+                            Ficha
+                        </button>
+                        <a href="${waUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="py-2 px-2 rounded-xl bg-roasted-gold text-dark-espresso hover:bg-roasted-gold-hover text-[10px] sm:text-[11px] font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-1 shadow-sm">
+                            <span>Pedir</span>
+                        </a>
+                    </div>
+                `;
+
+                card.addEventListener('click', () => {
+                    if (activeIndex !== i) {
+                        setActiveIndex(i);
+                    } else {
+                        openProductModal(p.id);
+                    }
+                });
+
+                track.appendChild(card);
+
+                const dot = document.createElement('button');
+                dot.type = 'button';
+                dot.className = 'w-2 h-2 rounded-full transition-all duration-300 ' + (i === 0 ? 'bg-roasted-gold w-5' : 'bg-roasted-gold/30 hover:bg-roasted-gold/60');
+                dot.setAttribute('aria-label', `Ir a fórmula ${i + 1}`);
+                dot.addEventListener('click', () => setActiveIndex(i));
+                dotsContainer.appendChild(dot);
+            });
+
+            updateStage();
+        }
+
+        function updateStage() {
+            const cards = track.querySelectorAll('.stage-card');
+            const dots = dotsContainer.querySelectorAll('button');
+            const n = currentProducts.length;
+            if (n === 0) return;
+
+            const isMobile = window.innerWidth < 640;
+            // En móvil, las tarjetas laterales se posicionan discretamente en los costados sin tapar la tarjeta central
+            const xOffset = isMobile ? 180 : 280;
+
+            cards.forEach((card, i) => {
+                let diff = i - activeIndex;
+                if (diff > n / 2) diff -= n;
+                if (diff < -n / 2) diff += n;
+
+                if (diff === 0) {
+                    // Tarjeta activa al centro absoluto: 100% visible, nítida, horizontal y sin distorsión
+                    card.style.display = 'flex';
+                    card.style.transform = `translateX(0px) translateZ(0px) rotateY(0deg) scale(1)`;
+                    card.style.opacity = '1';
+                    card.style.zIndex = '30';
+                    card.style.pointerEvents = 'auto';
+                    card.classList.add('border-roasted-gold', 'shadow-card-focus');
+                    card.classList.remove('border-roasted-gold/30');
+                } else if (diff === 1 || diff === -1) {
+                    // Tarjetas vecinas laterales con leve inclinación elegante
+                    card.style.display = 'flex';
+                    const tx = diff * xOffset;
+                    const ry = diff > 0 ? (isMobile ? -8 : -20) : (isMobile ? 8 : 20);
+                    const scale = isMobile ? 0.85 : 0.88;
+                    const opacity = isMobile ? '0.35' : '0.65';
+                    card.style.transform = `translateX(${tx}px) translateZ(-80px) rotateY(${ry}deg) scale(${scale})`;
+                    card.style.opacity = opacity;
+                    card.style.zIndex = '20';
+                    card.style.pointerEvents = 'auto';
+                    card.classList.remove('border-roasted-gold', 'shadow-card-focus');
+                    card.classList.add('border-roasted-gold/30');
+                } else if ((diff === 2 || diff === -2) && !isMobile) {
+                    card.style.display = 'flex';
+                    const tx = diff * (xOffset * 0.95);
+                    const ry = diff > 0 ? -32 : 32;
+                    card.style.transform = `translateX(${tx}px) translateZ(-200px) rotateY(${ry}deg) scale(0.76)`;
+                    card.style.opacity = '0.22';
+                    card.style.zIndex = '10';
+                    card.style.pointerEvents = 'auto';
+                    card.classList.remove('border-roasted-gold', 'shadow-card-focus');
+                    card.classList.add('border-roasted-gold/30');
+                } else {
+                    card.style.display = 'none';
+                    card.style.opacity = '0';
+                    card.style.pointerEvents = 'none';
+                }
+            });
+
+            indicator.textContent = `Fórmula ${activeIndex + 1} de ${n}`;
+            dots.forEach((dot, idx) => {
+                if (idx === activeIndex) {
+                    dot.className = 'w-5 h-2 rounded-full bg-roasted-gold transition-all duration-300';
+                } else {
+                    dot.className = 'w-2 h-2 rounded-full bg-roasted-gold/30 hover:bg-roasted-gold/60 transition-all duration-300';
+                }
+            });
+        }
+
+        function setActiveIndex(newIndex) {
+            const n = currentProducts.length;
+            if (n === 0) return;
+            activeIndex = ((newIndex % n) + n) % n;
+            updateStage();
+        }
+
+        function slideStage(direction) {
+            setActiveIndex(activeIndex + direction);
+        }
+
+        // Soporte Táctil Preciso en Móviles
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        viewport.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+
+        viewport.addEventListener('touchend', (e) => {
+            touchEndX = e.changedTouches[0].screenX;
+            const diff = touchEndX - touchStartX;
+            if (Math.abs(diff) > 35) {
+                slideStage(diff > 0 ? -1 : 1);
+            }
+        }, { passive: true });
+
+        let mouseStartX = 0;
+        let isMouseDown = false;
+
+        viewport.addEventListener('mousedown', (e) => {
+            isMouseDown = true;
+            mouseStartX = e.clientX;
+        });
+
+        window.addEventListener('mouseup', (e) => {
+            if (!isMouseDown) return;
+            isMouseDown = false;
+            const diff = e.clientX - mouseStartX;
+            if (Math.abs(diff) > 35) {
+                slideStage(diff > 0 ? -1 : 1);
+            }
+        });
+
+        window.addEventListener('resize', () => {
+            updateStage();
+        });
+
+        // ==========================================
+        // CARRITO DE COMPRAS (arrastrar o tocar +)
+        // ==========================================
+        const CART_KEY = 'ganoderma_cart_v1';
+        const WA_NUMBER = '51938455644';
+        let cart = {};
+        try { cart = JSON.parse(localStorage.getItem(CART_KEY)) || {}; } catch (e) { cart = {}; }
+
+        function saveCart() { try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch (e) {} }
+        const money = (n) => 'S/ ' + n.toFixed(2);
+
+        // Lee "S/ 45.00 (Promo: 3 x S/ 99)"; devuelve null si el precio es "Consultar"
+        function parsePrice(p) {
+            const m = String(p.price).match(/S\/\s*([\d.,]+)/);
+            if (!m) return null;
+            const unit = parseFloat(m[1].replace(',', ''));
+            const pm = String(p.price).match(/Promo:\s*(\d+)\s*x\s*S\/\s*([\d.,]+)/i);
+            return { unit, promo: pm ? { n: parseInt(pm[1], 10), total: parseFloat(pm[2].replace(',', '')) } : null };
+        }
+        function lineTotal(pr, q) {
+            if (!pr) return null;
+            if (pr.promo) {
+                const bundles = Math.floor(q / pr.promo.n);
+                return bundles * pr.promo.total + (q - bundles * pr.promo.n) * pr.unit;
+            }
+            return q * pr.unit;
+        }
+
+        function addToCart(id, silent) {
+            const p = productsData.find(x => x.id === id);
+            if (!p) return;
+            cart[id] = Math.min(99, (cart[id] || 0) + 1);
+            saveCart();
+            renderCart();
+            trackPixel('AddToCart', { content_name: p.name, content_ids: [String(id)], content_type: 'product', currency: 'PEN' });
+            if (!silent) showCartToast(p.name);
+        }
+        function changeQty(id, delta) {
+            const q = (cart[id] || 0) + delta;
+            if (q <= 0) delete cart[id]; else cart[id] = Math.min(99, q);
+            saveCart(); renderCart();
+        }
+        function removeFromCart(id) { delete cart[id]; saveCart(); renderCart(); }
+        function clearCart() { cart = {}; saveCart(); renderCart(); }
+
+        let toastTimer;
+        function showCartToast(name) {
+            const t = document.getElementById('cart-toast');
+            document.getElementById('cart-toast-text').textContent = 'Agregado: ' + name;
+            t.classList.remove('hidden'); t.classList.add('flex');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => { t.classList.add('hidden'); t.classList.remove('flex'); }, 2600);
+        }
+
+        function renderCart() {
+            const ids = Object.keys(cart).map(Number).filter(id => productsData.some(p => p.id === id));
+            const list = document.getElementById('cart-items');
+            list.innerHTML = '';
+            let total = 0, pending = [], units = 0, lines = [];
+
+            ids.forEach(id => {
+                const p = productsData.find(x => x.id === id);
+                const q = cart[id];
+                const pr = parsePrice(p);
+                const lt = lineTotal(pr, q);
+                units += q;
+                if (lt === null) { pending.push(p.name); lines.push('• ' + q + ' x ' + p.name + ' (precio por confirmar)'); }
+                else { total += lt; lines.push('• ' + q + ' x ' + p.name + ' — ' + money(lt)); }
+
+                const li = document.createElement('li');
+                li.className = 'flex flex-wrap items-center gap-x-3 gap-y-2 rounded-xl bg-black/40 border border-roasted-gold/15 p-2';
+                li.innerHTML = `
+                    <img src="${p.image}" alt="" width="48" height="48" loading="lazy" decoding="async" draggable="false" class="w-12 h-12 object-contain rounded-lg bg-black/40 shrink-0">
+                    <div class="min-w-[8rem] flex-1">
+                        <p class="text-xs font-semibold text-latte-cream leading-snug">${p.name}</p>
+                        <p class="text-[10px] text-latte-cream/50 leading-snug">${p.price}</p>
+                    </div>
+                    <div class="flex items-center gap-1 shrink-0 ml-auto sm:ml-0">
+                        <button type="button" onclick="changeQty(${id}, -1)" class="w-6 h-6 rounded-full border border-roasted-gold/40 text-roasted-gold text-sm leading-none hover:bg-roasted-gold hover:text-dark-espresso" aria-label="Quitar uno">−</button>
+                        <span class="w-6 text-center text-xs font-bold text-latte-cream">${q}</span>
+                        <button type="button" onclick="changeQty(${id}, 1)" class="w-6 h-6 rounded-full border border-roasted-gold/40 text-roasted-gold text-sm leading-none hover:bg-roasted-gold hover:text-dark-espresso" aria-label="Agregar uno">+</button>
+                    </div>
+                    <p class="w-20 text-right text-xs font-bold text-roasted-gold shrink-0">${lt === null ? 'Consultar' : money(lt)}</p>
+                    <button type="button" onclick="removeFromCart(${id})" class="text-latte-cream/40 hover:text-roasted-gold text-lg leading-none px-1" aria-label="Eliminar">×</button>`;
+                list.appendChild(li);
+            });
+
+            const has = ids.length > 0;
+            document.getElementById('cart-empty').classList.toggle('hidden', has);
+            document.getElementById('cart-footer').classList.toggle('hidden', !has);
+            document.getElementById('cart-clear').classList.toggle('hidden', !has);
+            document.getElementById('cart-count').textContent = units;
+            window.__cartTotal = total;
+            document.getElementById('cart-total').textContent = money(total);
+            document.getElementById('cart-note').textContent = pending.length
+                ? 'No incluye: ' + pending.join(', ') + ' (precio por confirmar). Las promos se aplican automáticamente.'
+                : 'Las promos se aplican automáticamente.';
+
+            let msg = 'Hola Ganoderma Perú, deseo comprar:\n' + lines.join('\n') + '\n\nTotal estimado: ' + money(total);
+            if (pending.length) msg += ' (más productos por confirmar precio)';
+            document.getElementById('cart-buy').href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
+        }
+
+        // Zona de arrastre
+        (function setupDropzone() {
+            const dz = document.getElementById('cart-dropzone');
+            dz.addEventListener('dragover', (ev) => { ev.preventDefault(); ev.dataTransfer.dropEffect = 'copy'; dz.classList.add('cart-drop-over'); });
+            dz.addEventListener('dragleave', () => dz.classList.remove('cart-drop-over'));
+            dz.addEventListener('drop', (ev) => {
+                ev.preventDefault();
+                dz.classList.remove('cart-drop-over', 'cart-drop-ready');
+                const id = parseInt(ev.dataTransfer.getData('text/plain'), 10);
+                if (!isNaN(id)) addToCart(id, true);
+            });
+        })();
+        renderCart();
+
+        function filterCatalog(cat) {
+            document.querySelectorAll('.pill-btn').forEach(btn => {
+                if (btn.dataset.cat === cat) {
+                    btn.className = 'pill-btn px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 bg-roasted-gold text-dark-espresso';
+                } else {
+                    btn.className = 'pill-btn px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 bg-dark-espresso border border-roasted-gold/30 text-latte-cream/70 hover:text-roasted-gold';
+                }
+            });
+
+            if (cat === 'todos') {
+                currentProducts = [...productsData];
+            } else {
+                currentProducts = productsData.filter(p => p.category === cat);
+            }
+
+            activeIndex = 0;
+            setupCards();
+        }
+
+        function openProductModal(id) {
+            const p = productsData.find(item => item.id === id);
+            if (!p) return;
+
+            document.getElementById('modal-img').src = p.image;
+            document.getElementById('modal-img').alt = p.name;
+            document.getElementById('modal-badge').textContent = p.badge;
+            document.getElementById('modal-category').textContent = p.categoryName;
+            document.getElementById('modal-title').textContent = p.name;
+            document.getElementById('modal-subtitle').textContent = p.subtitle;
+            document.getElementById('modal-price').textContent = p.price;
+            document.getElementById('modal-details').textContent = p.details;
+            document.getElementById('modal-prep').textContent = p.prep;
+            trackPixel('ViewContent', { content_name: p.name, content_ids: [String(id)], content_type: 'product', currency: 'PEN' });
+            document.getElementById('modal-ingredients').textContent = p.ingredients;
+            document.getElementById('modal-rs').textContent = p.rs || '';
+            document.getElementById('modal-rs-row').classList.toggle('hidden', !p.rs);
+
+            const waMsg = encodeURIComponent('Hola Ganoderma Perú, deseo comprar el producto: ' + p.name + ' (' + p.price + ')');
+            document.getElementById('modal-wa-btn').href = 'https://wa.me/51938455644?text=' + waMsg;
+
+            document.getElementById('product-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProductModal() {
+            document.getElementById('product-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function toggleFaq(index) {
+            const content = document.getElementById(`faq-content-${index}`);
+            const icon = document.getElementById(`faq-icon-${index}`);
+            const btn = document.getElementById(`faq-btn-${index}`);
+            const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+
+            if (isExpanded) {
+                content.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+                btn.setAttribute('aria-expanded', 'false');
+            } else {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+                btn.setAttribute('aria-expanded', 'true');
+            }
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        function openReclamosModal() {
+            const dateStr = new Date().toLocaleDateString('es-PE', { day: '2-digit', month: '2-digit', year: 'numeric' });
+            const correlativo = 'REC-2026-' + String(Math.floor(1000 + Math.random() * 9000));
+            document.getElementById('reclamo-correlativo').textContent = 'Hoja de Reclamación N°: ' + correlativo;
+            document.getElementById('reclamo-fecha').textContent = 'Fecha: ' + dateStr;
+            document.getElementById('reclamos-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeReclamosModal() {
+            document.getElementById('reclamos-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        // Pega aquí la URL de tu Apps Script (termina en /exec)
+        const RECLAMOS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzIp-9uSYm5YPtYCqBfH8PXp33WOH00lemsnVaZdPL30bzbvAbhSZk9FnkIuja9SRDL1Q/exec';
+
+        function handleReclamoSubmit(e) {
+            e.preventDefault();
+            const correlativo = document.getElementById('reclamo-correlativo').textContent;
+            const nombres = document.getElementById('rec-nombres').value.trim();
+            const tipodoc = document.getElementById('rec-tipodoc').value;
+            const numdoc = document.getElementById('rec-numdoc').value.trim();
+            const telefono = document.getElementById('rec-telefono').value.trim();
+            const email = document.getElementById('rec-email').value.trim();
+            const domicilio = document.getElementById('rec-domicilio').value.trim();
+            const bienTipo = document.querySelector('input[name="bien_tipo"]:checked').value;
+            const monto = document.getElementById('rec-monto').value.trim() || '0.00';
+            const producto = document.getElementById('rec-producto').value.trim();
+            const reclamacionTipo = document.querySelector('input[name="reclamacion_tipo"]:checked').value;
+            const detalle = document.getElementById('rec-detalle').value.trim();
+            const pedido = document.getElementById('rec-pedido').value.trim();
+
+            const reclamoData = {
+                correlativo,
+                timestamp: new Date().toISOString(),
+                nombres, tipodoc, numdoc, telefono, email, domicilio,
+                bienTipo, monto, producto, reclamacionTipo, detalle, pedido
+            };
+
+            try {
+                const history = JSON.parse(localStorage.getItem('reclamos_ganoderma_db') || '[]');
+                history.push(reclamoData);
+                localStorage.setItem('reclamos_ganoderma_db', JSON.stringify(history));
+            } catch(err) {}
+
+            const submitBtn = e.target.querySelector('button[type="submit"]');
+            const originalLabel = submitBtn.textContent;
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Enviando...';
+
+            const payload = new URLSearchParams({
+                correlativo: correlativo.replace('Hoja de Reclamación N°: ', ''),
+                nombres, tipodoc, numdoc, telefono, email, domicilio,
+                bienTipo, monto, producto, reclamacionTipo, detalle, pedido
+            });
+
+            fetch(RECLAMOS_ENDPOINT, { method: 'POST', mode: 'no-cors', body: payload })
+                .then(() => {
+                    alert(`Reclamación registrada con éxito: ${reclamoData.correlativo.replace('Hoja de Reclamación N°: ', '')}.\n\nTe enviamos una constancia a ${email}. Plazo de atención: 15 días hábiles conforme a ley.`);
+                    e.target.reset();
+                    closeReclamosModal();
+                })
+                .catch(() => {
+                    alert('No pudimos enviar tu reclamo en este momento. Por favor inténtalo nuevamente en unos minutos o escríbenos por WhatsApp al +51 938 455 644.');
+                })
+                .finally(() => {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = originalLabel;
+                });
+        }
+
+        // Modales Legales
+        const legalTexts = {
+            terminos: {
+                title: "Términos y Condiciones Generales de Venta",
+                body: `
+                    <p><strong>1. Identificación:</strong> Ganoderma Perú SAC, con RUC N° 20614774291, establecimiento en Av. Javier Prado Este 1802, San Borja, Lima. Distribuidores independientes autorizados.</p>
+                    <p><strong>2. Naturaleza:</strong> Alimentos e infusiones funcionales con extractos botánicos de Ganoderma lucidum. No son medicamentos.</p>
+                    <p><strong>3. Moneda y Precios:</strong> Precios en Soles peruanos (S/) con tributos de ley incluidos.</p>
+                    <p><strong>4. Despachos:</strong> Envíos a todo el Perú con Shalom: Lima Metropolitana el mismo día y provincias entre 24 y 72 horas, con seguimiento en tiempo real con tu número de orden.</p>
+                    <p><strong>5. Libro de Reclamaciones:</strong> Disponible en este portal conforme a la Ley N° 29571.</p>
+                `
+            },
+            privacidad: {
+                title: "Política de Privacidad y Tratamiento de Datos",
+                body: `
+                    <p><strong>1. Cumplimiento:</strong> Ley N° 29733 (Protección de Datos Personales de Perú) y D.S. N° 016-2024-JUS.</p>
+                    <p><strong>2. Finalidad:</strong> Tramitar pedidos, asesoría técnica y atención de reclamos.</p>
+                    <p><strong>3. Derechos ARCO:</strong> Ejercicio gratuito de Acceso, Rectificación, Cancelación, Oposición y Portabilidad vía WhatsApp o en sede física.</p>
+                `
+            },
+            cookies: {
+                title: "Política de Cookies",
+                body: `
+                    <p><strong>1. Uso:</strong> Empleamos cookies técnicas para el funcionamiento del sitio y, si aceptas, cookies de medición (Meta Pixel) para conocer el uso del sitio y mejorar nuestra publicidad. Si eliges &ldquo;Solo esenciales&rdquo;, no se activa la medición.</p>
+                    <p><strong>2. Control:</strong> Puedes configurar o eliminar el almacenamiento desde tu navegador.</p>
+                `
+            }
+        };
+
+        function openLegalModal(type) {
+            const data = legalTexts[type];
+            if (!data) return;
+            document.getElementById('legal-modal-title').textContent = data.title;
+            document.getElementById('legal-modal-body').innerHTML = data.body;
+            document.getElementById('legal-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLegalModal() {
+            document.getElementById('legal-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        // Inicialización
+        document.addEventListener('DOMContentLoaded', () => {
+            setupCards();
+        });
+    </script>
+</body>
+</html>
