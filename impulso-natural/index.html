@@ -177,6 +177,47 @@ h2{font-size:clamp(1.9rem,5.2vw,2.8rem);line-height:1.04;margin-bottom:12px;text
   body{padding-bottom:0}
 }
 
+/* ===== Formulario en primera pantalla (dic 2026) ===== */
+.hero{padding:4px 0 28px}
+.top{padding:10px 0}
+.top img{height:36px}
+.hero-grid{grid-template-areas:"copy" "media" "buy";gap:16px}
+.hero h1{font-size:clamp(1.75rem,7.4vw,2.6rem);line-height:1.06;margin-bottom:0}
+.hero .lead{display:none}
+.hero-media{display:grid;grid-template-columns:128px 1fr;gap:14px;align-items:center}
+.hero-media img{border-radius:16px!important;box-shadow:none!important}
+.hero-media .promo{margin:0;padding:6px 0 6px 14px}
+.promo-main{font-size:clamp(1.45rem,6vw,2rem)}
+.promo-sub{font-size:.9rem}
+.order-card{border:1px solid var(--card-line);max-width:none;padding:18px}
+.order-card .field{margin-bottom:12px}
+.packs{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:8px;position:relative}
+.packs input{position:absolute;opacity:0;pointer-events:none}
+.packs label{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;padding:8px 4px;border:1.5px solid var(--card-line);border-radius:10px;background:#fff;cursor:pointer;text-align:center;line-height:1.15}
+.packs label b{font-weight:700;font-size:1rem}
+.packs label span{font-size:.9rem;color:var(--card-soft)}
+.packs label em{position:absolute;top:-9px;left:50%;transform:translateX(-50%);font-style:normal;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--accent);color:var(--accent-ink);padding:2px 8px;border-radius:99px;white-space:nowrap}
+.packs input:checked+label{border-color:var(--card-ink);box-shadow:inset 0 0 0 1.5px var(--card-ink);background:var(--card)}
+.packs input:focus-visible+label{outline:3px solid var(--focus-card);outline-offset:2px}
+.sumline{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:2px 0 12px;padding:10px 0;border-top:1px solid var(--card-line);border-bottom:1px solid var(--card-line)}
+.sumline .total-num{font-size:1.9rem}
+.sumline small{color:var(--card-soft);font-size:.88rem}
+.order-card .cta{min-height:56px;font-size:1.05rem}
+.assure{margin-top:8px;text-align:center;font-size:.86rem;color:var(--card-soft)}
+.trust{list-style:none;padding:12px 0 0;margin:14px 0 0;border-top:1px solid var(--card-line);display:grid;gap:6px;font-size:.84rem;color:var(--card-soft)}
+.trust li{display:grid;grid-template-columns:18px 1fr;gap:6px;align-items:start}
+.trust li::before{content:"\2713";font-weight:700;color:var(--card-ink)}
+.trust b{color:var(--card-ink);font-weight:600}
+.sticky{padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.sticky .cta{width:100%;min-height:52px}
+@media (min-width:600px){.hero .lead{display:block}.hero-media{grid-template-columns:1fr}.hero-media .promo{margin-top:8px}}
+@media (min-width:900px){
+  .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,460px);grid-template-areas:"copy buy" "media buy";grid-template-rows:auto 1fr;column-gap:56px;row-gap:22px}
+  .hero-buy{align-self:start}
+  .hero-media{grid-template-columns:minmax(0,320px) 1fr;gap:28px}
+  .order-card{padding:26px}
+}
+
 /* ===== Tema ===== */
 
 :root{
@@ -196,6 +237,11 @@ h2{font-size:clamp(2.1rem,6vw,3.2rem);line-height:.98}
 .hero-media img{border-radius:22px}
 .band{border-block:1px solid var(--line)}
 
+/* Ajustes del formulario en primera pantalla (van después del tema) */
+@media (max-width:599px){.hero h1{font-size:clamp(1.7rem,7.6vw,2.3rem);line-height:1.04}}
+.promo-sub span,.promo-main span{white-space:nowrap}
+.order-card .cta{width:100%!important;min-width:0}
+@media (min-width:600px){.hero h1{margin-bottom:12px}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -227,15 +273,156 @@ fbq('track', 'PageView');
         <p class="lead">Cremoso, listo en un minuto y con moringa, yacón y almendra en cada sachet de 21 g.</p>
       </div>
       <div class="hero-media">
-        <img src="/impulso-natural/assets/img/producto.webp" width="900" height="900" alt="Caja de Impulso Natural Cappuccino 8 en 1 sobre una mesada de cocina con plantas" fetchpriority="high" decoding="async">
-      </div>
-      <div class="hero-buy">
+        <img src="/impulso-natural/assets/img/producto.webp" width="900" height="900" sizes="(min-width:900px) 320px, 128px" alt="Caja de Impulso Natural Cappuccino 8 en 1 sobre una mesada de cocina con plantas" fetchpriority="high" decoding="async">
         <div class="promo">
           <p class="promo-main"><span data-bind="promoUnits">3 cajas</span> por <span data-bind="promo">S/ 109</span></p>
-          <p class="promo-sub">Caja suelta <span data-bind="single">S/ 50</span>. Llevando 3, ahorras <span data-bind="save">S/ 41</span>.</p>
+          <p class="promo-sub">Caja suelta <span data-bind="single">S/ 50</span>. Ahorras <span data-bind="save">S/ 41</span>.</p>
         </div>
-        <a class="cta" id="heroCta" href="#pedido">Pedir mi promo</a>
-        <p class="microline">Delivery en Lima y envíos a provincia. El pago se confirma por WhatsApp.</p>
+      </div>
+      <div class="hero-buy" id="pedido">
+        <div class="order-card">
+          <form id="orderForm" novalidate autocomplete="on">
+            <fieldset class="field">
+              <legend class="label">Elige tu pedido</legend>
+              <div class="packs">
+                <input type="radio" name="qty" id="q1" value="1"><label for="q1"><b>1 caja</b><span>S/ 50</span></label>
+                <input type="radio" name="qty" id="q3" value="3" checked><label for="q3"><em>Promo</em><b>3 cajas</b><span>S/ 109</span></label>
+                <input type="radio" name="qty" id="q6" value="6"><label for="q6"><b>6 cajas</b><span>S/ 218</span></label>
+              </div>
+            </fieldset>
+
+            <div class="sumline">
+              <span>Total <small id="saveOut">Ahorras S/ 41</small></span>
+              <span class="total-num" id="totalOut">S/ 109</span>
+            </div>
+
+            <div class="field" id="fNombre">
+              <label class="label" for="nombre">Tu nombre</label>
+              <input type="text" id="nombre" name="nombre" autocomplete="given-name" autocapitalize="words" maxlength="80" aria-describedby="eNombre">
+              <p class="err" id="eNombre" hidden>Escribe tu nombre.</p>
+            </div>
+
+            <div class="field" id="fTel">
+              <label class="label" for="telefono">Tu celular (WhatsApp)</label>
+              <input type="tel" id="telefono" name="telefono" autocomplete="tel-national" inputmode="numeric" placeholder="987 654 321" maxlength="15" aria-describedby="eTel">
+              <p class="err" id="eTel" hidden>Escribe tu celular de 9 dígitos (empieza con 9).</p>
+            </div>
+
+            <div class="field" id="fLugar">
+              <label class="label" for="lugar">Distrito o ciudad</label>
+              <input type="text" id="lugar" name="lugar" list="lugares" autocomplete="off" autocapitalize="words" placeholder="Ej. San Borja o Arequipa" maxlength="80" aria-describedby="eLugar">
+              <datalist id="lugares">
+                <option value="Ancón">
+                <option value="Ate">
+                <option value="Barranco">
+                <option value="Breña">
+                <option value="Carabayllo">
+                <option value="Cercado de Lima">
+                <option value="Chaclacayo">
+                <option value="Chorrillos">
+                <option value="Cieneguilla">
+                <option value="Comas">
+                <option value="El Agustino">
+                <option value="Independencia">
+                <option value="Jesús María">
+                <option value="La Molina">
+                <option value="La Victoria">
+                <option value="Lince">
+                <option value="Los Olivos">
+                <option value="Lurigancho-Chosica">
+                <option value="Lurín">
+                <option value="Magdalena del Mar">
+                <option value="Miraflores">
+                <option value="Pachacámac">
+                <option value="Pucusana">
+                <option value="Pueblo Libre">
+                <option value="Puente Piedra">
+                <option value="Punta Hermosa">
+                <option value="Punta Negra">
+                <option value="Rímac">
+                <option value="San Bartolo">
+                <option value="San Borja">
+                <option value="San Isidro">
+                <option value="San Juan de Lurigancho">
+                <option value="San Juan de Miraflores">
+                <option value="San Luis">
+                <option value="San Martín de Porres">
+                <option value="San Miguel">
+                <option value="Santa Anita">
+                <option value="Santa María del Mar">
+                <option value="Santa Rosa">
+                <option value="Santiago de Surco">
+                <option value="Surquillo">
+                <option value="Villa El Salvador">
+                <option value="Villa María del Triunfo">
+                <option value="Bellavista">
+                <option value="Callao">
+                <option value="Carmen de la Legua Reynoso">
+                <option value="La Perla">
+                <option value="La Punta">
+                <option value="Ventanilla">
+                <option value="Mi Perú">
+                <option value="Arequipa">
+                <option value="Trujillo">
+                <option value="Chiclayo">
+                <option value="Piura">
+                <option value="Sullana">
+                <option value="Cusco">
+                <option value="Huancayo">
+                <option value="Ica">
+                <option value="Chincha">
+                <option value="Pisco">
+                <option value="Chimbote">
+                <option value="Huaraz">
+                <option value="Tacna">
+                <option value="Puno">
+                <option value="Juliaca">
+                <option value="Cajamarca">
+                <option value="Huánuco">
+                <option value="Ayacucho">
+                <option value="Abancay">
+                <option value="Tumbes">
+                <option value="Moquegua">
+                <option value="Ilo">
+                <option value="Tarapoto">
+                <option value="Moyobamba">
+                <option value="Pucallpa">
+                <option value="Iquitos">
+                <option value="Puerto Maldonado">
+                <option value="Huacho">
+                <option value="Barranca">
+                <option value="Cañete">
+                <option value="Huaral">
+                <option value="Jaén">
+                <option value="Chachapoyas">
+                <option value="Tarma">
+                <option value="Cerro de Pasco">
+                <option value="Huancavelica">
+                <option value="Talara">
+                <option value="Lambayeque">
+              </datalist>
+              <p class="err" id="eLugar" hidden>Escribe tu distrito (Lima) o tu ciudad.</p>
+            </div>
+
+            <input class="hp" type="text" name="web" id="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <button class="cta" type="submit" id="submitBtn">Pedir mi promo por WhatsApp</button>
+            <p class="assure">Te respondemos en minutos · Pago al recibir o transferencia</p>
+          </form>
+
+          <div class="done" id="doneBox" hidden>
+            <h3>Abriendo WhatsApp…</h3>
+            <p>Si no se abre solo, toca el botón para enviar tu pedido. Si no llega, te escribimos al número que dejaste.</p>
+            <a class="cta" id="waLink" href="#" rel="noopener">Abrir WhatsApp</a>
+            <button type="button" class="linkbtn" id="editBtn">Corregir mis datos</button>
+          </div>
+
+          <ul class="trust">
+            <li><span>Registro sanitario DIGESA <b>P2987022N/NAATRD</b></span></li>
+            <li><span>Envíos con <b>Shalom</b>: Lima el mismo día, provincias en 24 a 72 h</span></li>
+            <li><span>Tienda en <b>San Borja</b>: Av. Javier Prado Este 1802</span></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -317,146 +504,12 @@ fbq('track', 'PageView');
     </div>
   </section>
 
-  <section class="order" id="pedido" aria-labelledby="order-t">
-    <div class="wrap order-grid">
-      <div>
-        <h2 id="order-t">Arma tu pedido</h2>
-        <p class="order-lead">Elige cuántas cajas quieres y dónde las recibes. Te abrimos WhatsApp con el pedido ya escrito.</p>
-        <ol class="after">
-          <li><span>Envías tus datos desde aquí.</span></li>
-          <li><span>Se abre WhatsApp con tu pedido listo.</span></li>
-          <li><span>Eliges cómo pagar y coordinas la entrega.</span></li>
-        </ol>
-      </div>
-
-      <div class="order-card">
-        <form id="orderForm" novalidate autocomplete="on">
-          <div class="field">
-            <span class="label" id="qtyLabel">¿Cuántas cajas?</span>
-            <div class="qty" role="group" aria-labelledby="qtyLabel">
-              <button type="button" id="qtyMinus" aria-label="Quitar uno">&minus;</button>
-              <output id="qtyOut" aria-live="polite">3</output>
-              <button type="button" id="qtyPlus" aria-label="Agregar uno">+</button>
-            </div>
-            <p class="qty-hint" id="qtyHint"></p>
-          </div>
-
-          <div class="total">
-            <div class="total-left">
-              <span class="total-label">Total</span>
-              <span class="stamp" id="stamp">Promo aplicada</span>
-            </div>
-            <span class="total-num" id="totalOut">S/ 109</span>
-          </div>
-
-          <div class="field" id="fNombre">
-            <label class="label" for="nombre">Tu nombre</label>
-            <input type="text" id="nombre" name="nombre" autocomplete="name" maxlength="80" aria-describedby="eNombre">
-            <p class="err" id="eNombre" hidden>Escribe tu nombre.</p>
-          </div>
-
-          <div class="field" id="fTel">
-            <label class="label" for="telefono">Tu número de WhatsApp</label>
-            <input type="tel" id="telefono" name="telefono" autocomplete="tel-national" inputmode="numeric" placeholder="Ej. 987 654 321" maxlength="15" aria-describedby="eTel">
-            <p class="err" id="eTel" hidden>Escribe un celular de 9 dígitos que empiece con 9.</p>
-          </div>
-
-          <fieldset class="field">
-            <legend class="label">¿Dónde lo recibes?</legend>
-            <div class="seg">
-              <input type="radio" id="zLima" name="zona" value="Lima" checked>
-              <label for="zLima">Lima</label>
-              <input type="radio" id="zProv" name="zona" value="Provincia">
-              <label for="zProv">Provincia</label>
-            </div>
-          </fieldset>
-
-          <div class="field" id="fLima">
-            <label class="label" for="distrito">Distrito</label>
-            <input type="text" id="distrito" name="distrito" list="distritos" autocomplete="off" placeholder="Ej. Miraflores" maxlength="60" aria-describedby="eLima">
-            <datalist id="distritos">
-              <option value="Ancón">
-              <option value="Ate">
-              <option value="Barranco">
-              <option value="Breña">
-              <option value="Carabayllo">
-              <option value="Cercado de Lima">
-              <option value="Chaclacayo">
-              <option value="Chorrillos">
-              <option value="Cieneguilla">
-              <option value="Comas">
-              <option value="El Agustino">
-              <option value="Independencia">
-              <option value="Jesús María">
-              <option value="La Molina">
-              <option value="La Victoria">
-              <option value="Lince">
-              <option value="Los Olivos">
-              <option value="Lurigancho-Chosica">
-              <option value="Lurín">
-              <option value="Magdalena del Mar">
-              <option value="Miraflores">
-              <option value="Pachacámac">
-              <option value="Pucusana">
-              <option value="Pueblo Libre">
-              <option value="Puente Piedra">
-              <option value="Punta Hermosa">
-              <option value="Punta Negra">
-              <option value="Rímac">
-              <option value="San Bartolo">
-              <option value="San Borja">
-              <option value="San Isidro">
-              <option value="San Juan de Lurigancho">
-              <option value="San Juan de Miraflores">
-              <option value="San Luis">
-              <option value="San Martín de Porres">
-              <option value="San Miguel">
-              <option value="Santa Anita">
-              <option value="Santa María del Mar">
-              <option value="Santa Rosa">
-              <option value="Santiago de Surco">
-              <option value="Surquillo">
-              <option value="Villa El Salvador">
-              <option value="Villa María del Triunfo">
-              <option value="Bellavista">
-              <option value="Callao">
-              <option value="Carmen de la Legua Reynoso">
-              <option value="La Perla">
-              <option value="La Punta">
-              <option value="Ventanilla">
-              <option value="Mi Perú">
-            </datalist>
-            <p class="err" id="eLima" hidden>Escribe tu distrito.</p>
-          </div>
-
-          <div class="field" id="fProv" hidden>
-            <label class="label" for="provincia">Departamento y provincia</label>
-            <input type="text" id="provincia" name="provincia" autocomplete="off" placeholder="Ej. Arequipa, Arequipa" maxlength="80" aria-describedby="eProv">
-            <p class="err" id="eProv" hidden>Escribe tu departamento y provincia.</p>
-          </div>
-
-          <input class="hp" type="text" name="web" id="web" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-          <button class="cta" type="submit" id="submitBtn"><span>Pedir por WhatsApp</span><span id="ctaTotal">S/ 109</span></button>
-          <p class="fine">Se abre WhatsApp con tu pedido y ahí eliges cómo pagar. Usamos tus datos solo para atender tu pedido y escribirte sobre él.</p>
-        </form>
-
-        <div class="done" id="doneBox" hidden>
-          <h3>Tu pedido está listo</h3>
-          <p>Si WhatsApp no se abrió solo, toca el botón para enviarlo. Si no llega tu mensaje, te escribimos nosotros al número que dejaste.</p>
-          <a class="cta" id="waLink" href="#" rel="noopener">Abrir WhatsApp</a>
-          <button type="button" class="linkbtn" id="editBtn">Corregir mis datos</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section class="sec faq" aria-labelledby="faq-t">
     <div class="wrap">
       <h2 id="faq-t">Preguntas frecuentes</h2>
       <div class="faq-list">
-        <details><summary>¿Hacen delivery?</summary><p>Sí. Hacemos delivery en Lima y envíos a provincia. El costo y el tiempo de entrega se confirman por WhatsApp según tu zona.</p></details>
-        <details><summary>¿Cómo pago?</summary><p>Cuando se abra WhatsApp te enviamos los medios de pago disponibles y confirmas tu pedido ahí mismo.</p></details>
+        <details><summary>¿Hacen envíos?</summary><p>Sí. Enviamos con Shalom: en Lima llega el mismo día y a provincias en 24 a 72 horas. El costo de envío se confirma por WhatsApp según tu zona.</p></details>
+        <details><summary>¿Cómo pago?</summary><p>Pagas al recibir o por transferencia. Por WhatsApp te confirmamos tu pedido y los datos de pago.</p></details>
         <details><summary>¿Cuántas tazas rinde una caja?</summary><p>20 tazas: una por cada sachet de 21 g.</p></details>
         <details><summary>¿Cómo se conserva?</summary><p>En un lugar fresco y seco, a menos de 25 °C, lejos de la luz directa y de olores intensos. Vida útil: 2 años.</p></details>
         <details><summary>¿Tiene alérgenos?</summary><p>Contiene leche (suero de leche). Se fabrica en una línea de producción que también procesa derivados de soya, leche y cartílago de tiburón.</p></details>
@@ -473,9 +526,8 @@ fbq('track', 'PageView');
   </div>
 </footer>
 
-<div class="sticky" id="sticky" aria-hidden="true">
-  <p><span data-bind="promoUnits">3 cajas</span><b data-bind="promo">S/ 109</b></p>
-  <a class="cta" href="#pedido" tabindex="-1">Pedir mi promo</a>
+<div class="sticky" id="sticky">
+  <a class="cta" id="stickyCta" href="#pedido">Pedir mi promo por WhatsApp</a>
 </div>
 
 <script>
@@ -492,9 +544,8 @@ fbq('track', 'PageView');
     REF_PREFIX: 'IN',
     PRICE_SINGLE: 50,
     PRICE_PROMO: 109,   // precio de la promo
-    PROMO_QTY: 3,       // unidades que trae la promo
-    CUPS_PER_UNIT: 20,
-    MAX_QTY: 9
+    PROMO_QTY: 3,             // unidades que trae la promo
+    CUPS_PER_UNIT: 20
   };
   /* ========================================================= */
 
@@ -518,11 +569,17 @@ fbq('track', 'PageView');
     var v = bind[el.getAttribute('data-bind')];
     if (v !== undefined) el.textContent = v;
   });
+  document.querySelectorAll('input[name="qty"]').forEach(function (r) {
+    var n = +r.value, l = document.querySelector('label[for="' + r.id + '"] span');
+    if (l) l.textContent = fmt(total(n));
+  });
 
   /* Seguimiento Meta Pixel */
   function track(ev, params, opts) {
     try { if (window.fbq) { opts ? fbq('track', ev, params || {}, opts) : fbq('track', ev, params || {}); } } catch (e) {}
   }
+  // El píxel real ya cargó (antes de eso, fbq solo guarda los eventos en cola)
+  function pixelReady() { return !!(window.fbq && window.fbq.callMethod); }
   var viewed = false;
   function fireView() {
     if (viewed) return; viewed = true;
@@ -538,6 +595,7 @@ fbq('track', 'PageView');
   try {
     var qs = new URLSearchParams(location.search);
     KEYS.forEach(function (k) { if (qs.get(k)) attr[k] = qs.get(k); });
+    if (attr.fbclid && !attr.fbc_ts) attr.fbc_ts = Date.now();
     sessionStorage.setItem('gp_attr', JSON.stringify(attr));
   } catch (e) {}
 
@@ -556,108 +614,69 @@ fbq('track', 'PageView');
   var browser = /FBAN|FBAV/.test(ua) ? 'Facebook' : /Instagram/.test(ua) ? 'Instagram' : 'Otro';
   var device = /Mobi|Android|iPhone|iPad/.test(ua) ? 'Móvil' : 'Escritorio';
 
-  /* Cantidad y total */
-  var qty = P, started = false;
-  var qtyOut = $('#qtyOut'), qtyHint = $('#qtyHint'), totalOut = $('#totalOut'), ctaTotal = $('#ctaTotal');
-  var minus = $('#qtyMinus'), plus = $('#qtyPlus'), stamp = $('#stamp');
-
-  function hintFor(n) {
-    var t = total(n), rest = n % P, promos = Math.floor(n / P);
-    if (n < P) {
-      var save = P * CONFIG.PRICE_SINGLE - CONFIG.PRICE_PROMO;
-      var extra = CONFIG.PRICE_PROMO - t;
-      if (n === 1) return 'Escoge ' + P + ' ' + CONFIG.UNIT[1] + ' y pagas ' + fmt(CONFIG.PRICE_PROMO) + ' en vez de ' + fmt(P * CONFIG.PRICE_SINGLE) + '.';
-      return 'Agrega ' + (P - n) + ' más: ' + P + ' ' + CONFIG.UNIT[1] + ' cuestan ' + fmt(CONFIG.PRICE_PROMO) + ', solo ' + fmt(extra) + ' más que ' + n + '.';
-    }
-    if (rest === 0) return promos + (promos === 1 ? ' promo aplicada' : ' promos aplicadas') + ': ' + (promos * P) + ' ' + CONFIG.UNIT[1] + ' por ' + fmt(t) + '.';
-    var next = (promos + 1) * CONFIG.PRICE_PROMO - t;
-    return (promos * P) + ' en promo y ' + rest + ' a ' + fmt(CONFIG.PRICE_SINGLE) + '. Agrega ' + (P - rest) + ' más y completas otra promo (+' + fmt(next) + ').';
-  }
-  function render(animate) {
-    var t = total(qty);
-    qtyOut.textContent = qty + ' ' + unit(qty);
-    totalOut.textContent = fmt(t);
-    ctaTotal.textContent = fmt(t);
-    qtyHint.textContent = hintFor(qty);
-    minus.disabled = qty <= 1;
-    plus.disabled = qty >= CONFIG.MAX_QTY;
-    var applied = qty >= P && qty % P === 0;
-    stamp.classList.remove('on');
-    if (applied) { void stamp.offsetWidth; stamp.classList.add('on'); }
-    stamp.textContent = Math.floor(qty / P) > 1 ? 'Promos aplicadas' : 'Promo aplicada';
+  /* Cantidad (1, 3 o 6) y total */
+  var form = $('#orderForm'), started = false;
+  function qty() { var r = $('input[name="qty"]:checked'); return r ? +r.value : P; }
+  function render() {
+    var n = qty(), t = total(n), save = n * CONFIG.PRICE_SINGLE - t;
+    $('#totalOut').textContent = fmt(t);
+    $('#saveOut').textContent = save > 0 ? 'Ahorras ' + fmt(save) : '';
+    $('#submitBtn').textContent = n >= P ? 'Pedir mi promo por WhatsApp' : 'Pedir por WhatsApp';
   }
   function checkout() {
     if (started) return; started = true;
-    track('InitiateCheckout', { content_name: CONFIG.PRODUCT, content_type: 'product', num_items: qty, currency: 'PEN' });
+    track('InitiateCheckout', { content_name: CONFIG.PRODUCT, content_type: 'product', num_items: qty(), currency: 'PEN' });
   }
-  minus.addEventListener('click', function () { if (qty > 1) { qty--; render(); checkout(); } });
-  plus.addEventListener('click', function () { if (qty < CONFIG.MAX_QTY) { qty++; render(); checkout(); } });
-  $('#orderForm').addEventListener('focusin', checkout);
+  document.querySelectorAll('input[name="qty"]').forEach(function (r) { r.addEventListener('change', function () { render(); checkout(); }); });
+  form.addEventListener('focusin', checkout);
   render();
 
-  /* Lima o provincia */
-  var fLima = $('#fLima'), fProv = $('#fProv');
-  function zone() { return $('input[name="zona"]:checked').value; }
-  function syncZone() {
-    var lima = zone() === 'Lima';
-    fLima.hidden = !lima; fProv.hidden = lima;
-  }
-  document.querySelectorAll('input[name="zona"]').forEach(function (r) { r.addEventListener('change', syncZone); });
-  syncZone();
+  /* Lima o provincia: se deduce de lo que escribe */
+  var LIMA = ['Ancón', 'Ate', 'Barranco', 'Breña', 'Carabayllo', 'Cercado de Lima', 'Chaclacayo', 'Chorrillos', 'Cieneguilla', 'Comas', 'El Agustino', 'Independencia', 'Jesús María', 'La Molina', 'La Victoria', 'Lince', 'Los Olivos', 'Lurigancho-Chosica', 'Lurín', 'Magdalena del Mar', 'Miraflores', 'Pachacámac', 'Pucusana', 'Pueblo Libre', 'Puente Piedra', 'Punta Hermosa', 'Punta Negra', 'Rímac', 'San Bartolo', 'San Borja', 'San Isidro', 'San Juan de Lurigancho', 'San Juan de Miraflores', 'San Luis', 'San Martín de Porres', 'San Miguel', 'Santa Anita', 'Santa María del Mar', 'Santa Rosa', 'Santiago de Surco', 'Surquillo', 'Villa El Salvador', 'Villa María del Triunfo', 'Bellavista', 'Callao', 'Carmen de la Legua Reynoso', 'La Perla', 'La Punta', 'Ventanilla', 'Mi Perú'];
+  var norm = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim(); };
+  var limaSet = {}; LIMA.concat(['Lima', 'Surco', 'SJL', 'SMP', 'VES', 'VMT', 'SJM', 'Chosica', 'Cercado']).forEach(function (d) { limaSet[norm(d)] = 1; });
+  function zoneOf(lugar) { return limaSet[norm(lugar)] ? 'Lima' : 'Provincia'; }
 
-  /* Validación */
-  function check(fieldId, inputId, errId, min) {
-    var ok = $(inputId).value.trim().length >= min;
-    $(fieldId).classList.toggle('bad', !ok);
-    $(errId).hidden = ok;
-    $(inputId).setAttribute('aria-invalid', ok ? 'false' : 'true');
-    return ok;
+  /* Validación: el error aparece en el mismo campo y no se borra lo escrito */
+  function setErr(f, e, i, ok) {
+    $(f).classList.toggle('bad', !ok); $(e).hidden = ok; $(i).setAttribute('aria-invalid', ok ? 'false' : 'true'); return ok;
   }
   function phone() {
     var n = $('#telefono').value.replace(/\D/g, '');
     if (n.length === 11 && n.indexOf('51') === 0) n = n.slice(2);
     return /^9\d{8}$/.test(n) ? n : '';
   }
-  function checkTel() {
-    var ok = !!phone();
-    $('#fTel').classList.toggle('bad', !ok);
-    $('#eTel').hidden = ok;
-    $('#telefono').setAttribute('aria-invalid', ok ? 'false' : 'true');
-    return ok;
-  }
+  function okNombre() { return $('#nombre').value.trim().length >= 2; }
+  function okLugar() { return $('#lugar').value.trim().length >= 3; }
   function validate() {
     var bad = [];
-    if (!check('#fNombre', '#nombre', '#eNombre', 2)) bad.push('#nombre');
-    if (!checkTel()) bad.push('#telefono');
-    if (zone() === 'Lima') { if (!check('#fLima', '#distrito', '#eLima', 3)) bad.push('#distrito'); }
-    else { if (!check('#fProv', '#provincia', '#eProv', 3)) bad.push('#provincia'); }
+    if (!setErr('#fNombre', '#eNombre', '#nombre', okNombre())) bad.push('#nombre');
+    if (!setErr('#fTel', '#eTel', '#telefono', !!phone())) bad.push('#telefono');
+    if (!setErr('#fLugar', '#eLugar', '#lugar', okLugar())) bad.push('#lugar');
     if (bad.length) { $(bad[0]).focus(); return false; }
     return true;
   }
-  ['#nombre', '#telefono', '#distrito', '#provincia'].forEach(function (id) {
+  ['#nombre', '#telefono', '#lugar'].forEach(function (id) {
     $(id).addEventListener('input', function () {
       var f = $(id).closest('.field'); f.classList.remove('bad');
       var e = f.querySelector('.err'); if (e) e.hidden = true;
     });
   });
+  // Al salir del celular, avisa si le falta algo
+  $('#telefono').addEventListener('blur', function () { if ($('#telefono').value.trim()) setErr('#fTel', '#eTel', '#telefono', !!phone()); });
 
-  /* Mensaje de WhatsApp */
+  /* Mensaje de WhatsApp: corto */
   function buildMsg(d) {
-    var promos = Math.floor(d.qty / P);
-    var extra = promos ? ' (incluye ' + promos + (promos === 1 ? ' promo' : ' promos') + ')' : '';
-    var lugar = d.zona === 'Lima' ? 'Lima - Distrito: ' + d.lugar : 'Provincia - Lugar: ' + d.lugar;
     return [
-      'Pedido ' + ref,
-      'Hola Ganoderma Perú, quiero hacer este pedido:',
-      'Producto: ' + CONFIG.PRODUCT + ' (' + CONFIG.PRESENTATION + ')',
-      'Cantidad: ' + d.qty + ' ' + unit(d.qty) + extra,
-      'Total: ' + fmt(d.total),
+      'Hola, quiero pedir:',
+      CONFIG.PRODUCT + ' x ' + d.qty + ' ' + unit(d.qty) + ' = ' + fmt(d.total),
       'Nombre: ' + d.nombre,
-      'Zona: ' + lugar
+      (d.zona === 'Lima' ? 'Distrito: ' : 'Ciudad: ') + d.lugar,
+      'Ref. ' + ref
     ].join('\n');
   }
 
-  /* Guardar en Google Sheets */
+  /* Guardar en Google Sheets (en segundo plano, no retrasa WhatsApp) */
   function saveToSheet(d) {
     if (!CONFIG.SHEET_URL) { if (window.console) console.warn('SHEET_URL vacío: el pedido no se guardó en Google Sheets.'); return; }
     var fbclid = attr.fbclid || '';
@@ -666,7 +685,7 @@ fbq('track', 'PageView');
       nombre: d.nombre, telefono: '51' + d.telefono, zona: d.zona, lugar: d.lugar,
       utm_source: attr.utm_source || '', utm_medium: attr.utm_medium || '', utm_campaign: attr.utm_campaign || '',
       utm_content: attr.utm_content || '', utm_term: attr.utm_term || '', fbclid: fbclid,
-      fbp: cookie('_fbp'), fbc: cookie('_fbc') || (fbclid ? 'fb.1.' + Date.now() + '.' + fbclid : ''),
+      fbp: cookie('_fbp'), fbc: cookie('_fbc') || (fbclid ? 'fb.1.' + (attr.fbc_ts || Date.now()) + '.' + fbclid : ''),
       dispositivo: device, navegador: browser, ua: ua, pagina: location.origin + location.pathname, web: $('#web').value
     };
     try {
@@ -674,43 +693,62 @@ fbq('track', 'PageView');
     } catch (e) {}
   }
 
+  /* Abrir WhatsApp recién cuando el píxel pudo enviar el Lead:
+     espera a que el píxel esté cargado (máx. 2 s) y luego 300 ms más. */
+  function openWhatsApp(url) {
+    var waited = 0;
+    (function tick() {
+      if (pixelReady() || waited >= 2000) { setTimeout(function () { window.location.href = url; }, 300); return; }
+      waited += 100; setTimeout(tick, 100);
+    })();
+  }
+
   /* Enviar */
-  var form = $('#orderForm'), doneBox = $('#doneBox'), btn = $('#submitBtn');
+  var doneBox = $('#doneBox'), btn = $('#submitBtn');
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (!validate()) return;
-    var zona = zone();
+    var lugar = $('#lugar').value.trim().replace(/\s+/g, ' ');
     var d = {
-      qty: qty, total: total(qty), zona: zona,
+      qty: qty(), total: total(qty()), zona: zoneOf(lugar), lugar: lugar,
       nombre: $('#nombre').value.trim().replace(/\s+/g, ' '),
-      telefono: phone(),
-      lugar: (zona === 'Lima' ? $('#distrito').value : $('#provincia').value).trim().replace(/\s+/g, ' ')
+      telefono: phone()
     };
     btn.disabled = true;
     var sentKey = 'gp_sent_' + ref, sent = '';
     try { sent = sessionStorage.getItem(sentKey) || ''; } catch (e) {}
-    var sig = [d.qty, d.nombre, d.telefono, d.zona, d.lugar].join('|');
+    var sig = [d.qty, d.nombre, d.telefono, d.lugar].join('|');
     if (!$('#web').value && sent !== sig) {
       try { sessionStorage.setItem(sentKey, sig); } catch (e) {}
-      track('Lead', { content_name: CONFIG.PRODUCT, content_category: 'Pedido WhatsApp', num_items: d.qty, currency: 'PEN' }, { eventID: ref });
+      track('Lead', { content_name: CONFIG.PRODUCT, content_category: 'Pedido WhatsApp', num_items: d.qty, value: d.total, currency: 'PEN' }, { eventID: ref });
       saveToSheet(d);
     }
     var url = 'https://wa.me/' + CONFIG.WA_NUMBER + '?text=' + encodeURIComponent(buildMsg(d));
     $('#waLink').href = url;
     form.hidden = true; doneBox.hidden = false;
-    setTimeout(function () { window.location.href = url; }, 450);
+    openWhatsApp(url);
   });
   $('#editBtn').addEventListener('click', function () { doneBox.hidden = true; form.hidden = false; btn.disabled = false; });
 
-  /* Barra fija en móvil */
-  var sticky = $('#sticky'), heroCta = $('#heroCta'), orderEl = $('#pedido'), heroOut = false, orderIn = false;
-  function updSticky() { sticky.classList.toggle('on', heroOut && !orderIn); }
+  /* Botón fijo abajo (móvil): visible mientras el botón del formulario no está en pantalla */
+  var sticky = $('#sticky');
+  $('#stickyCta').addEventListener('click', function (e) {
+    e.preventDefault();
+    if (okNombre() && phone() && okLugar() && !form.hidden) { form.requestSubmit ? form.requestSubmit() : btn.click(); return; }
+    $('#pedido').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    var first = !okNombre() ? '#nombre' : !phone() ? '#telefono' : !okLugar() ? '#lugar' : null;
+    if (first) setTimeout(function () { $(first).focus({ preventScroll: true }); }, 350);
+  });
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (es) { heroOut = !es[0].isIntersecting && es[0].boundingClientRect.top < 0; updSticky(); }).observe(heroCta);
-    new IntersectionObserver(function (es) { orderIn = es[0].isIntersecting; updSticky(); }).observe(orderEl);
+    // Se muestra mientras el botón "Pedir" del formulario no se ve completo (descontando la barra)
+    var btnVisible = false;
+    var upd = function () { sticky.classList.toggle('on', !btnVisible && !form.hidden); };
+    new IntersectionObserver(function (es) { btnVisible = es[0].isIntersecting; upd(); }, { rootMargin: '0px 0px -76px 0px', threshold: 1 }).observe(btn);
+    form.addEventListener('submit', function () { setTimeout(upd, 0); });
+    $('#editBtn').addEventListener('click', function () { setTimeout(upd, 0); });
   }
 
-  /* Video opcional: se muestra solo si existe assets/video/reel.mp4 */
+  /* Video opcional: se muestra solo si existe el video */
   var reel = $('#reel');
   if (reel) reel.addEventListener('loadedmetadata', function () { $('#reelBox').hidden = false; $('#prep').classList.add('has-video'); });
 })();
