@@ -256,7 +256,7 @@ fbq('track', 'PageView');
         <div class="ing"><dt>Café instantáneo</dt><dd>La base del cappuccino</dd></div>
         <div class="ing"><dt>Ganoderma</dt><dd>Hongo reishi</dd></div>
         <div class="ing"><dt>Ginseng</dt><dd>Raíz</dd></div>
-        <div class="ing"><dt>Noni kiwi</dt></div>
+        <div class="ing"><dt>Noni kiwi</dt><dd>Fruta</dd></div>
         <div class="ing"><dt>Cebada</dt><dd>Cereal</dd></div>
         <div class="ing"><dt>Hojas de stevia en polvo</dt><dd>Endulzante de origen vegetal</dd></div>
         <div class="ing"><dt>Suero de leche</dt><dd>Contiene leche</dd></div>
@@ -467,7 +467,7 @@ fbq('track', 'PageView');
   <div class="wrap">
     <p>Ganoderma Perú SAC &middot; RUC 20614774291 &middot; Registro sanitario DIGESA P2987022N/NAATRD &middot; Av. Javier Prado Este 1802, Lima.</p>
     <p>Producto alimenticio. No es un medicamento.</p>
-    <p>Libro de reclamaciones virtual: <a href="https://www.ganodermaperu.com/" target="_blank" rel="noopener">www.ganodermaperu.com</a> (menú «Libro de Reclamaciones»)</p>
+    <p><a href="https://www.ganodermaperu.com/#libro-reclamaciones" target="_blank" rel="noopener">Libro de Reclamaciones virtual</a></p>
   </div>
 </footer>
 
@@ -708,9 +708,6 @@ fbq('track', 'PageView');
     new IntersectionObserver(function (es) { orderIn = es[0].isIntersecting; updSticky(); }).observe(orderEl);
   }
 
-  /* Video opcional: se muestra solo si existe assets/video/reel.mp4 */
-  var reel = $('#reel');
-  if (reel) reel.addEventListener('loadedmetadata', function () { $('#reelBox').hidden = false; $('#prep').classList.add('has-video'); });
 })();
 </script>
 </body>

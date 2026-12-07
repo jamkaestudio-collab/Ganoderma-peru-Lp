@@ -2226,6 +2226,8 @@
         // Inicialización
         document.addEventListener('DOMContentLoaded', () => {
             setupCards();
+            // Enlace directo al Libro de Reclamaciones: /#libro-reclamaciones (lo usan las landing pages)
+            if (location.hash === '#libro-reclamaciones') openReclamosModal();
         });
     </script>
 </body>
