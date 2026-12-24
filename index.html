@@ -658,6 +658,14 @@
             #esencia .rt-bg { position: absolute; left: 0; top: 0; width: 100%; height: calc(100% + 12svh); will-change: transform; }
             #esencia .rt-bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .6s ease; }
             #esencia .rt-bg img.is-on { opacity: 1; }
+            /* Video vertical de un producto: llena la pantalla en celular; en pantallas anchas va como tarjeta sobre su propio fondo difuminado */
+            #esencia .rt-vid { position: absolute; inset: 0; overflow: hidden; opacity: 0; transition: opacity .6s ease; }
+            #esencia .rt-vid.is-on { opacity: 1; }
+            #esencia .rt-vid i { position: absolute; inset: -40px; background-size: cover; background-position: 50% 40%; filter: blur(28px) brightness(.6); }
+            #esencia .rt-vid video { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
+            @media (min-aspect-ratio: 4/5) {
+                #esencia .rt-vid video { left: auto; right: clamp(40px, 11vw, 220px); top: calc(50svh + 16px); height: min(74svh, 960px); width: auto; aspect-ratio: 9/16; transform: translateY(-50%); border-radius: 24px; box-shadow: 0 24px 70px rgba(0,0,0,.5); }
+            }
             #esencia .rt-shade { position: absolute; inset: 0; pointer-events: none;
                 background:
                     linear-gradient(90deg, rgba(24,17,13,.82) 0%, rgba(24,17,13,.5) 38%, rgba(24,17,13,0) 70%),
@@ -705,7 +713,7 @@
             @media (max-width: 639px) { #esencia .rt-label { font-size: calc(var(--rt-u, 14px) * 2.1); } #esencia .rt-wheel { bottom: 24%; } }
             @media (prefers-reduced-motion: reduce) {
                 #esencia { height: 100svh; }
-                #esencia .rt-bg img, #esencia .rt-label, #esencia .rt-wheel, #esencia .rt-title { transition: none; }
+                #esencia .rt-bg img, #esencia .rt-vid, #esencia .rt-label, #esencia .rt-wheel, #esencia .rt-title { transition: none; }
             }
         </style>
 
@@ -846,15 +854,9 @@
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
 
                     <div class="lg:col-span-6 relative">
-                        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-warm-mocha/20 bg-dark-espresso group">
-                            <video id="coffee-video" loop muted playsinline preload="none" poster="assets/videos/coffee-pour-poster.webp" class="w-full h-80 sm:h-96 object-cover transition-transform duration-700 group-hover:scale-105">
-                                <source data-src="assets/videos/coffee-pour.mp4" type="video/mp4">
-                            </video>
-                            <div class="absolute inset-0 bg-gradient-to-t from-dark-espresso/80 via-transparent to-transparent"></div>
-                            <div class="absolute bottom-5 left-6 right-6 flex items-center justify-between text-xs text-latte-cream">
-                                <span class="font-serif italic text-sm text-roasted-gold">El arte del vertido gourmet</span>
-                                <span class="text-[10px] uppercase tracking-widest text-latte-cream/70">0% Acidez &bull; 100% Biodisponible</span>
-                            </div>
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-warm-mocha/20 bg-dark-espresso mx-auto" style="max-width:400px">
+                            <video id="reel-home" width="560" height="840" muted playsinline controls preload="none" poster="assets/videos/ganocoffee-reel.webp" src="assets/videos/ganocoffee-reel.mp4" aria-label="GanoCoffee Premium en video" style="display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover"></video>
+                            <button type="button" id="reel-home-sound" class="rounded-full text-xs font-semibold" style="position:absolute;top:12px;right:12px;min-height:44px;padding:0 16px;background:rgba(24,17,13,.78);color:#F5EFEB">Activar sonido</button>
                         </div>
                     </div>
 
@@ -1333,13 +1335,23 @@
         let currentProducts = [...productsData];
         let activeIndex = 0;
 
-        // Video de la sección Origen: solo se descarga y reproduce al acercarse
+        // Video de la sección Origen: se descarga y reproduce sin sonido recién cuando se ve en pantalla
         (function () {
-            const v = document.getElementById('coffee-video');
-            if (!v || !('IntersectionObserver' in window)) { if (v) { v.querySelector('source').src = v.querySelector('source').dataset.src; v.load(); v.play().catch(() => {}); } return; }
-            new IntersectionObserver((es, o) => es.forEach(e => {
-                if (e.isIntersecting) { const src = v.querySelector('source'); src.src = src.dataset.src; v.load(); v.play().catch(() => {}); o.disconnect(); }
-            }), { rootMargin: '300px' }).observe(v);
+            const reel = document.getElementById('reel-home');
+            const sound = document.getElementById('reel-home-sound');
+            if (!reel || !sound) return;
+            let auto = false; // true cuando la pausa la hizo la página y no la persona
+            let stopped = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            sound.addEventListener('click', () => { reel.muted = false; reel.currentTime = 0; stopped = false; reel.play().catch(() => {}); });
+            reel.addEventListener('volumechange', () => { sound.style.display = reel.muted ? '' : 'none'; });
+            reel.addEventListener('play', () => { stopped = false; });
+            reel.addEventListener('pause', () => { if (!auto) stopped = true; auto = false; });
+            if (!('IntersectionObserver' in window)) return;
+            new IntersectionObserver(es => {
+                const seen = es[es.length - 1].isIntersecting;
+                if (seen && reel.paused && !stopped) reel.play().catch(() => {});
+                else if (!seen && !reel.paused) { auto = true; reel.pause(); }
+            }, { threshold: 0.4 }).observe(reel);
         })();
 
         // ==========================================
@@ -1407,7 +1419,7 @@
                 { label: 'Lingzhi Coffee',       name: 'DXN Lingzhi Coffee 3 en 1',                   img: 'assets/hero/lingzhi-coffee-3en1.webp',   pos: '78% 50%' },
                 { label: 'Lingzhi Tea Latte',     name: 'Lingzhi Tea Latte DXN',                       img: 'assets/hero/lingzhi-tea-latte.webp',     pos: '72% 50%' },
                 { label: 'Coffee Extreme',       name: 'Coffee Extreme 8 en 1',                       img: 'assets/hero/coffee-extreme-8en1.webp',   pos: '58% 50%' },
-                { label: 'Impulso Natural',     name: 'Impulso Natural Cappuccino 8 en 1',           img: 'assets/hero/impulso-natural-8en1.webp',  pos: '78% 50%' },
+                { label: 'Impulso Natural',     name: 'Impulso Natural Cappuccino 8 en 1',           img: 'assets/hero/impulso-natural-8en1.webp',  pos: '78% 50%', video: 'assets/videos/perrito-portada.mp4', poster: 'assets/videos/perrito-portada.webp' },
                 { label: 'GanoCoff Premium',    name: 'GanoCoff Premium',                          img: 'assets/hero/ganocoffee-premium.webp',    pos: '85% 50%' }
             ];
             const isPhone = window.matchMedia('(max-width: 639px)').matches;
@@ -1445,6 +1457,32 @@
                 bg.appendChild(el);
                 return el;
             });
+
+            // ---------- Video de fondo (se crea y descarga solo al llegar a ese producto; la foto queda de respaldo) ----------
+            const vids = {};
+            function syncVideo() {
+                const it = ITEMS[state.sel];
+                if (it && it.video && !vids[state.sel]) {
+                    const box = document.createElement('div');
+                    box.className = 'rt-vid';
+                    const back = document.createElement('i');
+                    back.style.backgroundImage = 'url("' + it.poster + '")';
+                    const v = document.createElement('video');
+                    v.muted = true; v.loop = true; v.playsInline = true;
+                    v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
+                    v.preload = 'none'; v.poster = it.poster; v.src = it.video;
+                    box.append(back, v);
+                    bg.appendChild(box);
+                    void box.offsetWidth;                   // para que el primer fundido se anime
+                    vids[state.sel] = { box, v };
+                }
+                Object.keys(vids).forEach(k => {
+                    const on = +k === state.sel, v = vids[k].v;
+                    vids[k].box.classList.toggle('is-on', on);
+                    if (on && state.visible && !state.paused && !state.reduced && !document.hidden) { if (v.paused) v.play().catch(() => {}); }
+                    else if (!v.paused) v.pause();
+                });
+            }
 
             // ---------- Etiquetas: 3 copias de la lista = 21 botones accesibles ----------
             const labels = [];
@@ -1506,6 +1544,7 @@
                         else labels[n].el.removeAttribute('aria-current');
                     }
                     showImage(sel);
+                    syncVideo();
                     statusEl.textContent = 'Producto ' + (N - sel) + ' de ' + N + ': ' + ITEMS[sel].name;
                 } else if (nearest >= 0 && !labels[nearest].el.hasAttribute('aria-current')) {
                     labels.forEach(l => l.el.removeAttribute('aria-current'));
@@ -1648,6 +1687,7 @@
                 state.paused = p;
                 pauseBtn.textContent = p ? 'Reproducir' : 'Pausa';
                 pauseBtn.setAttribute('aria-pressed', String(p));
+                syncVideo();
                 kick();
             }
             function replay() {
@@ -1669,9 +1709,10 @@
             const io = new IntersectionObserver(entries => {
                 state.visible = entries[0].isIntersecting;
                 if (state.visible) { updateScrollInputs(); kick(); }
+                syncVideo();
             }, { threshold: 0 });
-            function onVisibility() { if (!document.hidden) { updateScrollInputs(); kick(); } }
-            function onReduced() { state.reduced = rmQuery.matches; updateScrollInputs(); kick(); }
+            function onVisibility() { if (!document.hidden) { updateScrollInputs(); kick(); } syncVideo(); }
+            function onReduced() { state.reduced = rmQuery.matches; updateScrollInputs(); kick(); syncVideo(); }
 
             const onPrev = () => step(1);
             const onNext = () => step(-1);
