@@ -7,7 +7,7 @@
 <meta name="description" content="Cappuccino 8 en 1 con algarrobina, tocosh, moringa y Ganoderma. Caja de 20 sachets de 21 g. Promo: 3 cajas por S/ 109. Pide por WhatsApp.">
 <meta name="robots" content="noindex, follow">
 <meta name="theme-color" content="#17100B">
-<link rel="preload" as="image" href="/impulso-natural/assets/img/producto.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="/impulso-natural/assets/img/producto.webp" imagesrcset="/impulso-natural/assets/img/producto-400.webp 400w, /impulso-natural/assets/img/producto.webp 900w" imagesizes="(min-width:900px) 320px, 128px" type="image/webp" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="/impulso-natural/assets/fonts/barlow-condensed-latin-800-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/impulso-natural/assets/fonts/barlow-latin-400-normal.woff2" crossorigin>
 <style>
@@ -70,7 +70,11 @@ h2{font-size:clamp(1.9rem,5.2vw,2.8rem);line-height:1.04;margin-bottom:12px;text
 .steps li::before{content:counter(s);font-family:var(--font-display);font-size:2.1rem;line-height:1;color:var(--accent-2)}
 .steps b{display:block;font-weight:600}
 .steps span{color:var(--ink-soft)}
-.prep-video{max-width:300px}
+.prep-video{max-width:300px;width:100%;margin-inline:auto}
+.reel{position:relative}
+.reel-sound{position:absolute;top:10px;right:10px;min-height:44px;padding:0 16px;border:0;border-radius:99px;background:rgba(0,0,0,.72);color:#fff;font:600 .9rem/1 var(--font-body);cursor:pointer}
+.reel-sound:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.reel-sound[hidden]{display:none}
 .prep-video video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:var(--radius);background:#000}
 .prep-video figcaption{margin-top:8px;font-size:.9rem;color:var(--ink-soft)}
 
@@ -262,7 +266,7 @@ fbq('track', 'PageView');
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2070151043887943&ev=PageView&noscript=1"></noscript>
 
 <header class="top">
-  <div class="wrap"><img src="/impulso-natural/assets/img/logo-claro.png" alt="Ganoderma Perú" width="75" height="44"></div>
+  <div class="wrap"><img src="/impulso-natural/assets/img/logo-claro.webp" alt="Ganoderma Perú" width="75" height="44"></div>
 </header>
 
 <main>
@@ -273,7 +277,7 @@ fbq('track', 'PageView');
         <p class="lead">Cremoso, listo en un minuto y con moringa, yacón y almendra en cada sachet de 21 g.</p>
       </div>
       <div class="hero-media">
-        <img src="/impulso-natural/assets/img/producto.webp" width="900" height="900" sizes="(min-width:900px) 320px, 128px" alt="Caja de Impulso Natural Cappuccino 8 en 1 sobre una mesada de cocina con plantas" fetchpriority="high" decoding="async">
+        <img src="/impulso-natural/assets/img/producto.webp" srcset="/impulso-natural/assets/img/producto-400.webp 400w, /impulso-natural/assets/img/producto.webp 900w" width="900" height="900" sizes="(min-width:900px) 320px, 128px" alt="Caja de Impulso Natural Cappuccino 8 en 1 sobre una mesada de cocina con plantas" fetchpriority="high" decoding="async">
         <div class="promo">
           <p class="promo-main"><span data-bind="promoUnits">3 cajas</span> por <span data-bind="promo">S/ 109</span></p>
           <p class="promo-sub">Caja suelta <span data-bind="single">S/ 50</span>. Ahorras <span data-bind="save">S/ 41</span>.</p>
@@ -451,12 +455,15 @@ fbq('track', 'PageView');
     </div>
   </section>
 
-  <section class="sec sec--alt prep" id="prep" aria-labelledby="prep-t">
+  <section class="sec sec--alt prep has-video" id="prep" aria-labelledby="prep-t">
     <div class="wrap">
       <h2 id="prep-t">Se prepara en un minuto</h2>
       <div class="prep-grid">
-        <figure class="prep-video" id="reelBox" hidden>
-          <video id="reel" muted playsinline controls preload="metadata" poster="/impulso-natural/assets/video/poster.jpg" src="/impulso-natural/assets/video/reel.mp4"></video>
+        <figure class="prep-video" id="reelBox">
+          <div class="reel">
+            <video id="reel" width="480" height="854" muted playsinline controls preload="none" poster="/impulso-natural/assets/video/perrito.webp" src="/impulso-natural/assets/video/perrito.mp4" aria-label="Impulso Natural en video"></video>
+            <button type="button" class="reel-sound" id="reelSound">Activar sonido</button>
+          </div>
           <figcaption>Impulso Natural en video</figcaption>
         </figure>
         <ol class="steps">
@@ -748,9 +755,24 @@ fbq('track', 'PageView');
     $('#editBtn').addEventListener('click', function () { setTimeout(upd, 0); });
   }
 
-  /* Video opcional: se muestra solo si existe el video */
-  var reel = $('#reel');
-  if (reel) reel.addEventListener('loadedmetadata', function () { $('#reelBox').hidden = false; $('#prep').classList.add('has-video'); });
+  /* Video: se descarga y reproduce sin sonido recién cuando se ve en pantalla */
+  var reel = $('#reel'), sound = $('#reelSound');
+  if (reel && sound) {
+    var auto = false; // true cuando la pausa la hizo la página y no la persona
+    var stopped = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var syncSound = function () { sound.hidden = !reel.muted; };
+    sound.addEventListener('click', function () { reel.muted = false; reel.currentTime = 0; stopped = false; reel.play().catch(function () {}); });
+    reel.addEventListener('volumechange', syncSound);
+    reel.addEventListener('play', function () { stopped = false; });
+    reel.addEventListener('pause', function () { if (!auto) stopped = true; auto = false; });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        var seen = es[es.length - 1].isIntersecting;
+        if (seen && reel.paused && !stopped) reel.play().catch(function () {});
+        else if (!seen && !reel.paused) { auto = true; reel.pause(); }
+      }, { threshold: 0.4 }).observe(reel);
+    }
+  }
 })();
 </script>
 </body>
