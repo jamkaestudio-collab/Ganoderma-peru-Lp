@@ -6,7 +6,7 @@
     <title>Café con Ganoderma en Lima | Ganoderma Perú</title>
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#18110D">
-    <meta name="description" content="Café funcional, cappuccino e infusiones con Ganoderma lucidum. Tienda en San Borja, Lima. Entrega el mismo día en Lima y envíos a todo el Perú con Shalom.">
+    <meta name="description" content="Café funcional, cappuccino e infusiones con Ganoderma lucidum. Tienda en Av. Javier Prado Este 1802, Lima. Entrega el mismo día en Lima y envíos a todo el Perú con Shalom.">
     <link rel="canonical" href="https://www.ganodermaperu.com/">
 
     <!-- Open Graph -->
@@ -27,7 +27,8 @@
     <meta name="twitter:description" content="Somos mucho más que café. Fórmulas botánicas con Ganoderma lucidum.">
     <meta name="twitter:image" content="https://www.ganodermaperu.com/assets/og-image.jpg">
 
-    <link rel="preload" as="image" href="assets/hero/ganocoffee-premium.webp" type="image/webp" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/hero/ganocoffee-premium-movil.webp" type="image/webp" media="(max-width: 639px) and (max-aspect-ratio: 3/5)" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/hero/ganocoffee-premium.webp" type="image/webp" media="not all and (max-width: 639px) and (max-aspect-ratio: 3/5)" fetchpriority="high">
     <link rel="icon" type="image/png" href="assets/brand/logo_gold.png">
 
     <!-- Google Fonts -->
@@ -144,7 +145,7 @@
    "address": {
     "@type": "PostalAddress",
     "streetAddress": "Av. Javier Prado Este 1802",
-    "addressLocality": "San Borja",
+    "addressLocality": "Lima",
     "addressRegion": "Lima",
     "addressCountry": "PE"
    },
@@ -1114,7 +1115,7 @@
                     <div class="p-5 rounded-2xl glass-dark">
                         <span class="text-[9px] tracking-widest uppercase text-roasted-gold block mb-1">Tienda Física</span>
                         <strong class="text-xs text-latte-cream block font-semibold">Av. Javier Prado Este 1802</strong>
-                        <span class="text-[11px] text-latte-cream/60 block">San Borja, Lima</span>
+                        <span class="text-[11px] text-latte-cream/60 block">Lima, Perú</span>
                         <span class="text-[11px] text-roasted-gold block mt-0.5">Todos los días: 9 am - 6 pm</span>
                     </div>
 
@@ -1149,7 +1150,7 @@
                     <p class="text-[11px] text-latte-cream/60 font-light leading-relaxed max-w-sm">
                         Ganoderma Perú SAC comercializa bebidas botánicas funcionales y adaptógenos de alta pureza. Distribuidores independientes autorizados.
                     </p>
-                    <p class="text-[10px] text-latte-cream/40">RUC: 20614774291 &bull; DIGESA: P2987022N/NAATRD &bull; Av. Javier Prado Este 1802, San Borja, Lima</p>
+                    <p class="text-[10px] text-latte-cream/40">RUC: 20614774291 &bull; DIGESA: P2987022N/NAATRD &bull; Av. Javier Prado Este 1802, Lima</p>
                 </div>
 
                 <div class="md:col-span-3 space-y-2">
@@ -1247,7 +1248,7 @@
             <div class="border-b border-roasted-gold/30 pb-4 mb-5 text-center">
                 <span class="text-[10px] font-bold uppercase tracking-widest text-roasted-gold block mb-1">REPÚBLICA DEL PERÚ &bull; LEY N° 29571</span>
                 <h2 class="font-serif text-2xl font-bold text-latte-cream">Libro de Reclamaciones Virtual</h2>
-                <p class="text-[11px] text-latte-cream/60 mt-0.5">Ganoderma Perú SAC &bull; RUC: 20614774291 &bull; Av. Javier Prado Este 1802, San Borja, Lima</p>
+                <p class="text-[11px] text-latte-cream/60 mt-0.5">Ganoderma Perú SAC &bull; RUC: 20614774291 &bull; Av. Javier Prado Este 1802, Lima</p>
                 <div class="mt-2 text-[10px] text-roasted-gold">
                     <span id="reclamo-correlativo">Hoja de Reclamación N°: REC-2026-0000</span> &bull; <span id="reclamo-fecha">Fecha: 31/10/2026</span>
                 </div>
@@ -1423,7 +1424,10 @@
                 { label: 'GanoCoff Premium',    name: 'GanoCoff Premium',                          img: 'assets/hero/ganocoffee-premium.webp',    pos: '85% 50%' }
             ];
             const isPhone = window.matchMedia('(max-width: 639px)').matches;
-            const ITEMS = ITEMS_ALL.filter(it => !(it.desktopOnly && isPhone)); // MochaRico solo en escritorio
+            // En celular vertical se usa el recorte liviano (mismo encuadre) de cada foto
+            const lightHero = window.matchMedia('(max-width: 639px) and (max-aspect-ratio: 3/5)').matches;
+            const ITEMS = ITEMS_ALL.filter(it => !(it.desktopOnly && isPhone)) // MochaRico solo en escritorio
+                .map(it => lightHero ? Object.assign({}, it, { img: it.img.replace('.webp', '-movil.webp') }) : it);
             const N = ITEMS.length;
             const COPIES = 3;
             const PITCH = 5.25;            // unidades de diseño entre etiquetas
@@ -2226,7 +2230,7 @@
             terminos: {
                 title: "Términos y Condiciones Generales de Venta",
                 body: `
-                    <p><strong>1. Identificación:</strong> Ganoderma Perú SAC, con RUC N° 20614774291, establecimiento en Av. Javier Prado Este 1802, San Borja, Lima. Distribuidores independientes autorizados.</p>
+                    <p><strong>1. Identificación:</strong> Ganoderma Perú SAC, con RUC N° 20614774291, establecimiento en Av. Javier Prado Este 1802, Lima. Distribuidores independientes autorizados.</p>
                     <p><strong>2. Naturaleza:</strong> Alimentos e infusiones funcionales con extractos botánicos de Ganoderma lucidum. No son medicamentos.</p>
                     <p><strong>3. Moneda y Precios:</strong> Precios en Soles peruanos (S/) con tributos de ley incluidos.</p>
                     <p><strong>4. Despachos:</strong> Envíos a todo el Perú con Shalom: Lima Metropolitana el mismo día y provincias entre 24 y 72 horas, con seguimiento en tiempo real con tu número de orden.</p>
